@@ -3076,7 +3076,7 @@ function cardHTML(p,isFeatured=false){
  const focus={solo:'50% 12%',calendar:'50% 25%',diabetes:'50% 25%',school:'50% 25%',salmon:'50% 15%',lutein:'50% 15%',herbal:'50% 25%',dm:'50% 30%'}[p.id]||'50% 50%';
  const coverStyle=a?' style="--crop-focus:'+focus+';--art-ratio:'+a.w+' / '+a.h+';--native-w:'+a.w+'px;--native-h:'+a.h+'px"':'';
  const title=p.title;
- const featuredLabels={bodymap:['網站視覺'],cancer:['活動視覺'],solo:['內容企劃'],nuts:['品牌視覺']};
+ const featuredLabels={bodymap:['圖像設計'],cancer:['活動視覺'],solo:['內容企劃'],nuts:['品牌視覺']};
  const featuredDescriptions={bodymap:'人體、器官與系統素材繪製',cancer:'論壇識別、專區版面與活動素材',solo:'自主選題、文章撰寫與插畫',nuts:'品牌包裝、商品實拍與介紹頁'};
  const meta=isFeatured?'':p.subtitle?'':'<p class="meta">'+esc(p.source)+'</p>';
  const heading=isFeatured?'<div class="featured-title-row"><h3>'+esc(title)+'</h3>'+(featuredLabels[p.id]||[]).slice(0,2).map(label=>'<span class="featured-specialty">'+esc(label)+'</span>').join('')+'</div>':'<h3>'+esc(title)+'</h3>';
