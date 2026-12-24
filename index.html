@@ -2532,6 +2532,47 @@ html{overflow-x:hidden} @supports(overflow:clip){html{overflow-x:clip}}
  #home h1.hero-title{display:flex;align-items:baseline;justify-content:center;font-size:min(7.5vw,36px);gap:.2em;text-align:center}
  #home h1.hero-title span.hero-title-tail,#home h1.hero-title span.hero-title-part{margin:0;white-space:nowrap}
 }
+</style><style id="mobile77">
+@media(max-width:650px){
+ #home.hero{display:flex;flex-direction:column;gap:0;padding-top:18px}
+ #home .hero-symbol{order:-1;margin:0 auto 12px;padding:0;width:100%;justify-content:center}
+ #home .hero-symbol-art{width:min(62%,224px)}
+ #home .hero-copy{width:100%;margin:0}
+ #home .hero-copy,#home .hero-intro,#home .intro{text-align:center}
+ #home .intro{margin-inline:auto;text-wrap:balance}
+ #home .hero-actions{justify-content:center}
+}
+@media(max-width:760px){
+ .footer{padding-bottom:calc(76px + env(safe-area-inset-bottom,0px))}
+ #detail-view .ig-title77{white-space:nowrap}
+ #detail-view .article-preview-copy{padding:16px}
+ #detail-view .project-date77 .date-dot77{display:none}
+ #detail-view .project-date77{display:block;margin-top:3px;max-width:100%}
+ #detail-view .detail-header .kicker,#detail-view .gallery-heading h2,#detail-view .book-rights p,#detail-view h3,#contact p,.footer-rights p{line-break:strict;text-wrap:balance}
+ #detail-view .detail-header .detail-role p,#detail-view .detail-header .detail-intro{ text-wrap:balance }
+ #home .hero-actions{row-gap:10px}
+ #detail-view .project-nav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:stretch;gap:16px}
+ #detail-view .project-nav a{font-weight:600;line-height:1.5;font-size:14px;min-height:44px;padding:6px 0;max-width:100%}
+ #detail-view .project-nav a:only-child{grid-column:1/-1;text-align:center}
+ #detail-view .project-nav .nav-colon{display:none}
+ #detail-view .project-nav .nav-work{display:block;color:var(--ink);font-size:13px;font-weight:400;margin-top:5px;text-wrap:balance}
+ #detail-view .project-nav a:first-child::before{content:'← ';font-weight:400}
+ #detail-view .project-nav a:last-child:not(:only-child) .nav-label::after{content:' →';font-weight:400}
+}
+</style><style id="mobile78">
+.long78{display:none}
+@media(max-width:760px){
+ #detail-view .commerce-layout{display:none}
+ #detail-view .nuts-pair{grid-template-columns:minmax(0,1fr)}
+ #detail-view .long78{display:block;max-width:100%;margin:0 auto;padding:0;background:none;border:0;color:var(--accent);cursor:zoom-in;font:inherit}
+ #detail-view .long78 img{width:100%;height:auto;max-height:none;display:block}
+ #detail-view .long78 span{display:block;font-size:13px;line-height:1.5;padding-bottom:8px;text-align:right}
+}
+#reader78{width:96vw;max-width:96vw;overflow:hidden;background:var(--bg);margin:auto}
+#reader78 form{display:flex;align-items:center;justify-content:space-between;padding:4px 12px;font-size:14px}
+#reader78 button{border:none;background:none;color:var(--accent);font:inherit;min-height:44px;min-width:48px;cursor:pointer}
+#reader78 section{height:76vh;height:76dvh;overflow:auto;overscroll-behavior:contain}
+#reader78 img{display:block;max-width:none;width:165%;height:auto;margin:auto}
 </style></head>
 <body>
 <header class="header"><div class="nav-wrap"><a class="wordmark" href="#home" aria-label="返回首頁">Emily Ho<span>.</span><small>何宜庭</small></a><nav aria-label="主選單"><a href="#works">精選作品</a><a href="#archive">作品分類</a><a href="#about">關於我</a><a href="#contact">聯絡</a></nav></div></header>
@@ -3078,7 +3119,7 @@ function commerceLongHTML(s){
  const count=cuts.length-1;
  
  const panels=cuts.slice(0,-1).map((start,i)=>{const height=cuts[i+1]-start;return '<div class="long-segment"><div class="long-slice" style="--slice-h:'+(100*height/a.w)+'%;--slice-ratio:'+a.w+' / '+height+';--slice-start:'+(-start/a.h*100)+'%">'+img(a,s.title+' 第 '+(i+1)+' 段')+'</div><span class="long-part-label">第 '+(i+1)+' 段</span></div>'}).join('');
- return '<section class="gallery-section">'+heading(s)+'<div class="commerce-layout" style="--native-w:'+a.w+'px;--panels-max:'+(a.w*count+12*(count-1))+'px;--parts:'+count+'"><div class="long-panels">'+panels+'</div><aside class="long-overview"><p class="long-overview-title">完整長圖</p>'+'<div class="long-overview-button">'+img(a,s.title+' 原圖縮覽')+'</div>'+'</aside></div>'+sectionLink(s.link)+'</section>';
+ return '<section class="gallery-section">'+heading(s)+'<button type="button" class="long78" style="width:'+a.w+'px" aria-label="放大查看'+esc(s.title)+'"><span>點擊看大圖</span>'+img(a,s.title)+'</button><div class="commerce-layout" style="--native-w:'+a.w+'px;--panels-max:'+(a.w*count+12*(count-1))+'px;--parts:'+count+'"><div class="long-panels">'+panels+'</div><aside class="long-overview"><p class="long-overview-title">完整長圖</p>'+'<div class="long-overview-button">'+img(a,s.title+' 原圖縮覽')+'</div>'+'</aside></div>'+sectionLink(s.link)+'</section>';
 }
 let bookState=null;
 function bookRights(s){
@@ -3406,7 +3447,7 @@ function composeCase(view,id){
 function detail(p){
  lbItems=[];bookState=null;spreadState=null;current=p;$('#home-view').hidden=true;$('#archive-view').hidden=true;$('#detail-view').hidden=false;
  let pool=returnHash==='#content/client'?clientProjects:returnHash.startsWith('#category/')?projects.filter(x=>x.cat===returnHash.slice(10)):returnHash==='#works'?featuredProjects:projects;if(!pool.includes(p))pool=projects;const i=pool.indexOf(p),prev=pool[i-1],next=pool[i+1];
- $('#detail-view').innerHTML='<a class="back" href="'+returnHash+'">'+(returnHash==='#works'?'返回精選推薦':returnHash==='#content/client'&&clientProjects.includes(p)?'返回品牌合作圖解':'返回作品分類')+'</a><div class="detail-header"><div><p class="kicker">'+esc(catName(p.cat))+' · '+esc(p.source)+(p.year?' · '+esc(p.year):'')+'</p><h1>'+esc(p.title)+'</h1>'+(p.desc?'<p class="detail-intro">'+esc(p.desc)+'</p>':'')+''+(p.links&&!['kids','baseball','journal'].includes(p.id)?'<div class="detail-links">'+p.links.map(l=>'<a href="'+esc(l[1])+'" target="_blank" rel="noopener noreferrer">'+esc(l[0])+'</a>').join('')+'</div>':'')+'</div><aside class="detail-role"><h2>專案角色</h2><p>'+esc(p.role)+'</p></aside></div>'+projectSections(p)+'<nav class="project-nav" aria-label="其他作品">'+(prev?'<a href="#project/'+prev.id+'">上一個作品：'+esc(prev.title)+'</a>':'<a href="'+returnHash+'">返回作品列表</a>')+(next?'<a href="#project/'+next.id+'">下一個作品：'+esc(next.title)+'</a>':'<a href="'+returnHash+'">返回作品列表</a>')+'</nav>';
+ $('#detail-view').innerHTML='<a class="back" href="'+returnHash+'">'+(returnHash==='#works'?'返回精選推薦':returnHash==='#content/client'&&clientProjects.includes(p)?'返回品牌合作圖解':'返回作品分類')+'</a><div class="detail-header"><div><p class="kicker">'+esc(catName(p.cat))+' · '+esc(p.source)+(p.year?'<span class=project-date77><span class=date-dot77> · </span>'+esc(p.year)+'</span>':'')+'</p><h1>'+esc(p.title)+'</h1>'+(p.desc?'<p class="detail-intro">'+esc(p.desc)+'</p>':'')+''+(p.links&&!['kids','baseball','journal'].includes(p.id)?'<div class="detail-links">'+p.links.map(l=>'<a href="'+esc(l[1])+'" target="_blank" rel="noopener noreferrer">'+esc(l[0])+'</a>').join('')+'</div>':'')+'</div><aside class="detail-role"><h2>專案角色</h2><p>'+esc(p.role)+'</p></aside></div>'+projectSections(p)+'<nav class="project-nav" aria-label="其他作品">'+(prev?'<a href="#project/'+prev.id+'"><span class="nav-label">上一個作品</span><span class="nav-colon">：</span><span class="nav-work">'+esc(prev.title)+'</span></a>':'<a href="'+returnHash+'">返回作品列表</a>')+(next?'<a href="#project/'+next.id+'"><span class="nav-label">下一個作品</span><span class="nav-colon">：</span><span class="nav-work">'+esc(next.title)+'</span></a>':'<a href="'+returnHash+'">返回作品列表</a>')+'</nav>';
  if(['scar','printads','newyear','kgc'].includes(p.id)){
   const view=$('#detail-view'),info=view.querySelector('.detail-header'),nav=view.querySelector('.project-nav');
   const shell=document.createElement('div'),content=document.createElement('div');
@@ -3415,6 +3456,9 @@ function detail(p){
   info.before(shell);shell.append(info,content);
  }
  composeCase($('#detail-view'),p.id);
+ if(p.id==='hello')for(const headingEl of document.querySelectorAll('#detail-view h2,#detail-view h3')){
+ if(headingEl.textContent.trim()==='Facebook 單圖與 Instagram 三格')headingEl.innerHTML='Facebook 單圖與 <span class="ig-title77">Instagram 三格</span>';
+ }
  document.title=p.title+'｜Emily Ho';window.scrollTo({top:0,behavior:'instant'});
 }
 function guideArticleHTML(c){
@@ -3520,4 +3564,21 @@ window.addEventListener('hashchange',route);route();
  for(const mark of marks){mark.classList.add('mark-pending');observer.observe(mark);}
 })();
 </script>
-<button id="top66" type="button" aria-label="返回頂端" title="返回頂端" hidden>↑</button><script>(()=>{const b=document.getElementById('top66');const update=()=>{b.hidden=window.scrollY<500||!!document.querySelector('dialog[open]')};window.addEventListener('scroll',update,{passive:true});window.addEventListener('hashchange',update);b.addEventListener('click',()=>window.scrollTo({top:0,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'}));update()})();</script></body></html>
+<button id="top66" type="button" aria-label="返回頂端" title="返回頂端" hidden>↑</button><script>(()=>{const b=document.getElementById('top66');const update=()=>{b.hidden=window.scrollY<500||!!document.querySelector('dialog[open]')};window.addEventListener('scroll',update,{passive:true});window.addEventListener('hashchange',update);b.addEventListener('click',()=>window.scrollTo({top:0,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'}));update()})();</script><dialog id="reader78" aria-label="長圖檢視"><form method="dialog"><span>滑動查看圖片細節</span><button autofocus>關閉 ×</button></form><section tabindex="0"><img alt=""></section></dialog>
+<script>
+(()=>{
+ const box=document.getElementById('reader78'),area=box.querySelector('section'),pic=box.querySelector('img');
+ document.getElementById('detail-view').addEventListener('click',e=>{
+ const btn=e.target.closest('.long78');if(!btn)return;
+ const source=btn.querySelector('img');
+ const r=source.getBoundingClientRect(),hit=e.target===source&&e.detail>0&&r.width>0;
+ const x=hit?(e.clientX-r.left)/r.width:0,y=hit?(e.clientY-r.top)/r.height:0;
+ pic.alt=source.alt;pic.width=source.width;pic.height=source.height;pic.src=source.src;
+ box.showModal();
+ const position=()=>{if(box.open&&pic.src===source.src){area.scrollTop=y*pic.offsetHeight-area.clientHeight/2;area.scrollLeft=x*pic.offsetWidth-area.clientWidth/2}};
+ if(pic.complete)position();else pic.addEventListener('load',position,{once:true});
+ });
+ box.addEventListener('click',e=>{if(e.target===box)box.close()});
+ window.addEventListener('hashchange',()=>{if(box.open)box.close()});
+})();
+</script></body></html>
