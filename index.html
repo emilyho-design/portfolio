@@ -2573,7 +2573,11 @@ html{overflow-x:hidden} @supports(overflow:clip){html{overflow-x:clip}}
 #reader78 button{border:none;background:none;color:var(--accent);font:inherit;min-height:44px;min-width:48px;cursor:pointer}
 #reader78 section{height:76vh;height:76dvh;overflow:auto;overscroll-behavior:contain}
 #reader78 img{display:block;max-width:none;width:165%;height:auto;margin:auto}
-</style></head>
+</style><style id="portfolio-80-featured-labels">
+#works #featured-grid .featured-card .featured-specialty{margin:0;color:var(--accent);font-size:12px;font-weight:500;letter-spacing:.045em;line-height:1.5;overflow-wrap:anywhere}
+@media(max-width:650px){#works #featured-grid .featured-card .featured-specialty{font-size:11px;letter-spacing:.015em;line-height:1.5}}
+</style>
+</head>
 <body>
 <header class="header"><div class="nav-wrap"><a class="wordmark" href="#home" aria-label="返回首頁">Emily Ho<span>.</span><small>何宜庭</small></a><nav aria-label="主選單"><a href="#works">精選作品</a><a href="#archive">作品分類</a><a href="#about">關於我</a><a href="#contact">聯絡</a></nav></div></header>
 <main id="home-view">
@@ -3070,8 +3074,10 @@ function cardHTML(p,isFeatured=false){
  const focus={solo:'50% 12%',calendar:'50% 25%',diabetes:'50% 25%',school:'50% 25%',salmon:'50% 15%',lutein:'50% 15%',herbal:'50% 25%',dm:'50% 30%'}[p.id]||'50% 50%';
  const coverStyle=a?' style="--crop-focus:'+focus+';--art-ratio:'+a.w+' / '+a.h+';--native-w:'+a.w+'px;--native-h:'+a.h+'px"':'';
  const title=p.title;
- const meta=isFeatured||p.subtitle?'':'<p class="meta">'+esc(p.source)+'</p>';
- return '<a class="project-card category-'+p.cat+' '+(isFeatured?'featured-card '+(p.id==='solo'?'featured-solo':''):'')+'" href="'+(p.href||'#project/'+p.id)+'"><div class="cover '+(logo?'logo':(!isFeatured&&a&&a.w/a.h<0.85&&p.cat==='campaign'?'crop-tall':''))+'"'+coverStyle+'>'+(isFeatured?img(a,p.title).replace('loading="lazy"','loading="eager" fetchpriority="high"'):img(a,p.title))+'</div><div class="card-copy">'+meta+'<h3>'+esc(title)+'</h3><p class="detail-summary">'+esc(p.subtitle||p.desc||p.role)+'</p></div></a>';
+ const featuredLabels={bodymap:'網站視覺・插畫設計',cancer:'主視覺・專題網站',solo:'內容企劃・資訊圖解',nuts:'商品攝影・電商視覺'};
+ const featuredDescriptions={bodymap:'人體、器官與系統素材繪製',cancer:'論壇識別、專區版面與活動素材',solo:'自主選題、文章撰寫與插畫',nuts:'品牌包裝、商品實拍與介紹頁'};
+ const meta=isFeatured?'<p class="featured-specialty">'+esc(featuredLabels[p.id]||'')+'</p>':p.subtitle?'':'<p class="meta">'+esc(p.source)+'</p>';
+ return '<a class="project-card category-'+p.cat+' '+(isFeatured?'featured-card '+(p.id==='solo'?'featured-solo':''):'')+'" href="'+(p.href||'#project/'+p.id)+'"><div class="cover '+(logo?'logo':(!isFeatured&&a&&a.w/a.h<0.85&&p.cat==='campaign'?'crop-tall':''))+'"'+coverStyle+'>'+(isFeatured?img(a,p.title).replace('loading="lazy"','loading="eager" fetchpriority="high"'):img(a,p.title))+'</div><div class="card-copy">'+meta+'<h3>'+esc(title)+'</h3><p class="detail-summary">'+esc((isFeatured&&featuredDescriptions[p.id])||p.subtitle||p.desc||p.role)+'</p></div></a>';
 }
 $('#featured-grid').innerHTML=featuredProjects.map(p=>cardHTML(p,true)).join('');
 $('#category-grid').innerHTML=CATEGORY.map(c=>'<a class="category-card" href="'+categoryHash(c[0])+'"><span>'+esc(c[1])+'</span><small>'+esc(c[2])+'</small></a>').join('')+'<a class="category-card category-all" href="#archive"><span>全部作品</span><small>All Projects</small></a>';
