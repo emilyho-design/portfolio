@@ -2595,12 +2595,14 @@ html{overflow-x:hidden} @supports(overflow:clip){html{overflow-x:clip}}
 @media(max-width:760px){#detail-view[data-project="baseball"] .baseball-card-section .gallery.baseball-card-grid{grid-template-columns:1fr!important;gap:24px!important}.baseball-card-stack{width:100%;max-width:480px;margin-inline:auto}}
 </style>
 
-<style id="portfolio-v92-card-alignment">
+<style id="portfolio-v93-card-hierarchy">
 @media(min-width:761px){
-#detail-view[data-project="baseball"] .baseball-card-section .gallery.baseball-card-grid{align-items:stretch}
-#detail-view[data-project="baseball"] .baseball-card-mockup{display:flex;flex-direction:column;min-height:0}
-#detail-view[data-project="baseball"] .baseball-card-mockup .baseball-desk{flex:1;aspect-ratio:auto;min-height:0}
-#detail-view[data-project="baseball"] .baseball-card-mockup figcaption{margin-top:7px}
+#detail-view[data-project="baseball"] .baseball-card-section .gallery.baseball-card-grid{grid-template-columns:minmax(0,7fr) minmax(0,3fr)!important;align-items:center;gap:clamp(24px,4vw,56px)!important}
+#detail-view[data-project="baseball"] .baseball-card-mockup .baseball-desk{aspect-ratio:1.4}
+#detail-view[data-project="baseball"] .baseball-desk img{width:53%}
+#detail-view[data-project="baseball"] .baseball-desk .desk-front{top:12%;left:13%}
+#detail-view[data-project="baseball"] .baseball-desk .desk-back{bottom:12%;right:12%}
+#detail-view[data-project="baseball"] .baseball-card-stack{align-self:center;gap:18px}
 }
 </style>
 </head>
