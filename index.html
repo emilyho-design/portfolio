@@ -2646,7 +2646,7 @@ html{overflow-x:hidden} @supports(overflow:clip){html{overflow-x:clip}}
 <main id="archive-view" class="archive wrap" hidden>
  <a class="back" href="#works">返回精選推薦</a>
  <div class="archive-header"><h1 id="archive-title">全部作品</h1><p id="archive-subtitle"></p></div>
- <div class="filter-bar"><div class="filters" id="filters" role="group" aria-label="作品分類"></div><div class="toolbar"><label for="source">作品來源</label><select id="source"><option value="all">全部來源</option><option value="heho">Heho 與旗下品牌</option><option value="freelance">獨立接案</option></select><label for="search" class="sr-only">搜尋作品</label><input id="search" type="search" placeholder="搜尋目前分類的作品"><button hidden id="reset75" type="button">清除篩選</button><span id="count" role="status"></span></div></div>
+ <div class="filter-bar"><div class="filters" id="filters" role="group" aria-label="作品分類"></div><div class="toolbar"><label for="source">作品來源</label><select id="source"><option value="all">全部來源</option><option value="heho">Heho 及相關品牌</option><option value="freelance">獨立接案</option></select><label for="search" class="sr-only">搜尋作品</label><input id="search" type="search" placeholder="搜尋目前分類的作品"><button hidden id="reset75" type="button">清除篩選</button><span id="count" role="status"></span></div></div>
  <div class="project-grid" id="project-grid"></div><p id="empty" class="empty" hidden>找不到符合條件的作品。試試其他分類或搜尋字詞。</p>
 </main>
 <main id="detail-view" class="detail wrap" hidden></main>
@@ -2679,7 +2679,7 @@ P('solo','自主圖文企劃與健康圖解','content','Heho','自主選題、�
  '文章聚焦腹瀉期間的飲食疑問，將原文重點整理為飲食原則、食物類別及三餐示例。以情境人物、流程箭頭與餐點插圖區分不同資訊層級，使圖文在單張版面中仍保有清楚的閱讀順序。'
  ]}
  ],{featured:true,cover:['solo','07']}),
-P('herbal','MY HOPE 草本生活週｜電商活動視覺','commerce','希望商城（Heho 相關企業）','以植物元素與主題字體建立自然、生活感的活動主視覺，延伸官網、社群與各裝置版位。','活動視覺、標題與多尺寸行銷素材製作。',[S('活動主視覺','herbal',['01'],'single'),S('行銷版位延伸','herbal',['02','03','04','05'],'mixed')],{featured:true}),
+P('herbal','MY HOPE 草本生活週｜電商活動視覺','commerce','希望商城（Heho 關係企業旗下品牌）','以植物元素與主題字體建立自然、生活感的活動主視覺，延伸官網、社群與各裝置版位。','活動視覺、標題與多尺寸行銷素材製作。',[S('活動主視覺','herbal',['01'],'single'),S('行銷版位延伸','herbal',['02','03','04','05'],'mixed')],{featured:true}),
 P('template','Heho 品牌日曆模板','brand','Heho','品牌成立初期建立日曆視覺模板，統一日期、品牌識別、圖文編排與配色規則，兼顧量產及主題彈性。原始模板於 2017–2022 年沿用約五年。','初始模板建立與規格整理；後續團隊改版不列為個人設計成果。',[S('2021 日曆範例','template',['01','02','03','04'],'grid'),S('原始模板與後續團隊改版對照','template',['01','06'],'grid','後續改版調整日期圖形、配色、圖文配置，仍保留部分原始識別元素。後續改版非本人設計。',['2021 原始模板','後續團隊改版'])],{year:'2017–2022／後續改版參考',featured:true}),
 P('kids','heho親子站','brand','Heho','為 Heho 親子內容網站設計原始品牌識別，並延伸至親子衛教桌曆。','原始 Logo 與圖形識別設計；後續品牌改色不列入個人成果。',[S('網站logo','kids',['01','02'],'grid'),S('親子桌曆設計','calendar',['01','02','03'],'grid')],{links:[['品牌網站','https://kids.heho.com.tw/']]}),
 P('baseball','Go Baseball 夠棒網','brand','Heho','運用棒球、球棒與動態字樣建立運動媒體的品牌識別，鮮明配色延伸至名片。','Logo、品牌配色與名片設計。',[S('網站logo','baseball',['01'],'single'),S('名片應用','baseball',['02','03'],'grid')],{links:[['夠棒網','https://gobaseball.gogoal.com.tw']]}),
@@ -2701,10 +2701,10 @@ P('printads','專刊與平面廣告','print','Heho','依合作品牌需求整合
  ['children','MY HOPE 兒童節促銷','以活潑色彩、童趣元素與節慶文字整合促銷資訊。'],
  ['mother','MY HOPE 母親節促銷','以溫馨配色及節慶主題呈現商品與優惠。'],
  ['member','MY HOPE 夏日會員回娘家','以夏日色彩與模組化資訊區塊呈現多重會員優惠。']
-].map(([id,title,desc])=>P(id,title,'commerce','希望商城（Heho 相關企業）',desc,'活動主視覺、多尺寸版位延伸及宣傳素材製作。',[S('活動主視覺',id,['01'],'single'),S('官網、社群及活動版位',id,['02','03','04','05'],'mixed')])),
-P('drink','新百祿商品活動圖','commerce','希望商城（Heho 相關企業）','以商品包裝、清爽背景與促銷訴求整合夏日商品宣傳。','社群、文章廣告、限時動態商品視覺。',[S('商品宣傳素材','drink',['01','02','03'],'mixed')]),
-P('lutein','視晶明 DX｜產品廣告與介紹頁','commerce','希望商城（Heho 相關企業）','延伸保健食品包裝色彩，整合商品特色、成分及使用情境，製作多版位宣傳和商品詳情頁。','商品視覺與介紹長圖；部分詳情圖素材透過 AI 生成輔助。',[S('新品主視覺','lutein',['01'],'single'),S('多版位延伸','lutein',['02','03','04'],'three'),{...S('商品介紹長圖','lutein',['05'],'commerce-long','部分視覺素材運用 AI 輔助生成。'),breaks:[0,934,2048]}]),
-P('salmon','鮭密紅蚓激酶 PLUS｜產品廣告與介紹頁','commerce','希望商城（Heho 相關企業）','延續商品紅色系與波浪元素，發展宣傳版型與商品介紹長圖。','商品素材整合、版面設計；情境照片與商品角度變化使用 AI 輔助。',[S('商品主視覺','salmon',['01'],'single'),S('多版位延伸','salmon',['02','03','04'],'three','限時動態的商品角度運用 AI 輔助。'),{...S('商品介紹長圖','salmon',['05'],'commerce-long','情境照片使用 AI 輔助生成。'),breaks:[0,594,1450,2048]}]),
+].map(([id,title,desc])=>P(id,title,'commerce','希望商城（Heho 關係企業旗下品牌）',desc,'活動主視覺、多尺寸版位延伸及宣傳素材製作。',[S('活動主視覺',id,['01'],'single'),S('官網、社群及活動版位',id,['02','03','04','05'],'mixed')])),
+P('drink','新百祿商品活動圖','commerce','希望商城（Heho 關係企業旗下品牌）','以商品包裝、清爽背景與促銷訴求整合夏日商品宣傳。','社群、文章廣告、限時動態商品視覺。',[S('商品宣傳素材','drink',['01','02','03'],'mixed')]),
+P('lutein','視晶明 DX｜產品廣告與介紹頁','commerce','希望商城（Heho 關係企業旗下品牌）','延伸保健食品包裝色彩，整合商品特色、成分及使用情境，製作多版位宣傳和商品詳情頁。','商品視覺與介紹長圖；部分詳情圖素材透過 AI 生成輔助。',[S('新品主視覺','lutein',['01'],'single'),S('多版位延伸','lutein',['02','03','04'],'three'),{...S('商品介紹長圖','lutein',['05'],'commerce-long','部分視覺素材運用 AI 輔助生成。'),breaks:[0,934,2048]}]),
+P('salmon','鮭密紅蚓激酶 PLUS｜產品廣告與介紹頁','commerce','希望商城（Heho 關係企業旗下品牌）','延續商品紅色系與波浪元素，發展宣傳版型與商品介紹長圖。','商品素材整合、版面設計；情境照片與商品角度變化使用 AI 輔助。',[S('商品主視覺','salmon',['01'],'single'),S('多版位延伸','salmon',['02','03','04'],'three','限時動態的商品角度運用 AI 輔助。'),{...S('商品介紹長圖','salmon',['05'],'commerce-long','情境照片使用 AI 輔助生成。'),breaks:[0,594,1450,2048]}]),
 P('hello','佐撇子｜品牌吉祥物與世界哈囉日','social','獨立接案','原創品牌吉祥物，結合各國問候方式、服飾與趣味情境，維持品牌角色的辨識度。','吉祥物原創設計、角色插畫與節日主題視覺、FB／IG 拆圖設計。',[S('節日主題圖','hello',['01'],'single'),S('Instagram 三格','hello',['02','03','04'],'strip')],{year:'2022–2023 · 無 AI',featured:true}),
 P('newyear','佐撇子｜春節賀圖','social','獨立接案','以傳統日曆為發想，延伸除夕至初五的六款賀圖，配合每日社群發布。','原創吉祥物節慶造型、情境插畫、系列版型設計。',[S('除夕至初五','newyear',['01','02','03','04','05','06'],'three')],{year:'2023 · 無 AI'}),
 P('webqa','佐撇子｜網頁製作疑難雜症','social','獨立接案','以角色與問答式版型進行知識圖文設計，依 FB／IG 特性重新配置。','角色插畫、資訊視覺化、跨平台社群版型。',[S('Facebook 封面','webqa',['01'],'single'),S('Facebook 及 IG 拆圖','webqa',['02','03','04','05'],'grid'),S('Q&A 圖文','webqa',['06','07','08','09'],'grid')],{year:'2022–2023 · 無 AI'}),
