@@ -2605,25 +2605,42 @@ html{overflow-x:hidden} @supports(overflow:clip){html{overflow-x:clip}}
 #detail-view[data-project="baseball"] .baseball-card-stack{align-self:center;gap:18px}
 }
 </style>
+
+<style id="v94-refinements">
+#home .hero .intro{margin-bottom:0}#home .hero-intro{padding-bottom:0}
+.footer{display:block}.footer-rights{max-width:none}
+#detail-view[data-project="baseball"] .baseball-card-section figcaption{display:none}
+#detail-view[data-project="chubb"] .gallery.three .figure:last-child,#detail-view[data-project="chubb"] .gallery.three .figure:last-child button,#detail-view[data-project="chubb"] .gallery.three .figure:last-child .static-art,#detail-view[data-project="chubb"] .gallery.three .figure:last-child img{background:transparent!important;box-shadow:none!important;border:0!important}
+.platform88 .monitor89-page>img,.platform88 .monitor94-ad>img{display:block;width:100%;height:auto;max-width:100%;object-fit:contain;flex-shrink:0}
+.platform88-stage.monitor94-only{grid-template-columns:minmax(0,1fr);max-width:860px;margin-inline:auto;padding:clamp(16px,4vw,44px)}
+.monitor94-only>figure{max-width:700px;width:100%;margin-inline:auto}.monitor94-ad{width:100%;margin:auto}
+@media(max-width:650px){
+ html{overflow-x:hidden;scroll-padding-top:76px}body{overflow-x:hidden;padding-top:67px}
+ .header{position:fixed;top:0;left:0;right:0;width:100%;z-index:50;background:var(--header-coffee);backdrop-filter:none;-webkit-backdrop-filter:none;transform:translateZ(0);-webkit-transform:translateZ(0);backface-visibility:hidden;-webkit-backface-visibility:hidden;transition:none}
+ .header .nav-wrap{height:66px}
+ .platform88-stage.monitor89-stage{grid-template-columns:minmax(0,1fr);gap:18px;padding:14px}
+ .platform88 .monitor89-header{font-size:7px;padding:4px}.platform88 .monitor89-nav{font-size:7px}
+}
+</style>
 </head>
 <body>
 <header class="header"><div class="nav-wrap"><a class="wordmark" href="#home" aria-label="返回首頁">Emily Ho<span>.</span><small>何宜庭</small></a><nav aria-label="主選單"><a href="#works">精選作品</a><a href="#archive">作品分類</a><a href="#about">關於我</a><a href="#contact">聯絡</a></nav></div></header>
 <main id="home-view">
 <section class="hero wrap" id="home">
  <div class="hero-copy"><h1 class="hero-title"><span class="hero-title-part">平面設計</span> <span class="hero-title-tail"><span class="hero-separator">×</span> 視覺傳達</span></h1>
- <div class="hero-intro"><p class="intro">我是何宜庭，累積七年多視覺設計經驗。擅長將複雜的健康資訊轉化為易懂的圖解，也參與品牌識別、專題網站與電商視覺設計。</p><div class="hero-actions"><a class="button primary" href="#works">查看精選作品</a><a class="button secondary" href="#archive">瀏覽全部作品</a></div></div>
+ <div class="hero-intro"><p class="intro">我是何宜庭，累積七年多視覺設計經驗。擅長將複雜的健康資訊轉化為易懂的圖解，也參與品牌識別、專題網站與電商視覺設計。</p></div>
  </div>
  <div class="hero-symbol" aria-hidden="true"><svg class="hero-symbol-art" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 431" aria-hidden="true"><defs><filter id="identity-edge-clean" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB" primitiveUnits="userSpaceOnUse"><feMorphology in="SourceAlpha" operator="erode" radius="1.6" result="cleanAlpha"/><feComposite in="SourceGraphic" in2="cleanAlpha" operator="in"/></filter></defs><image href="assets/images/8da11dd4835ce895.png" x="0" y="0" width="1000" height="431" filter="url(#identity-edge-clean)"/></svg></div>
 </section>
 <section class="works wrap" id="works">
- <div class="section-head"><div><p class="kicker">SELECTED WORKS</p><h2>精選推薦</h2></div><a class="editorial-all" href="#archive">瀏覽全部作品 <span aria-hidden="true">↗</span></a></div>
+ <div class="section-head"><div><p class="kicker">SELECTED WORKS</p><h2>精選推薦</h2></div></div>
  <div class="project-grid featured-grid" id="featured-grid"></div>
 </section>
 <section class="categories wrap" id="categories">
  <div class="section-head"><div><p class="kicker">WORK BY CATEGORY</p><h2>作品分類</h2></div></div>
  <div id="category-grid" class="category-grid" aria-label="依分類瀏覽作品"></div>
 </section>
-<section id="about" class="about"><div class="wrap about-grid"><div><p class="kicker">ABOUT ME</p><h2>關於我</h2><div class="hero-identity"><span class="identity-name" role="img" aria-label="Emily Ho."><svg xmlns="http://www.w3.org/2000/svg" viewBox="69 -833 4229 1079" aria-hidden="true"><path d="M91 0H556V-124H239V-322H498V-446H239V-617H545V-741H91Z" pathLength="1" style="--trace-delay:0.000s"/><path d="M649 0H796V-385C835 -428 871 -448 903 -448C957 -448 982 -418 982 -331V0H1128V-385C1168 -428 1204 -448 1236 -448C1289 -448 1314 -418 1314 -331V0H1460V-349C1460 -490 1406 -574 1287 -574C1215 -574 1160 -530 1108 -476C1082 -538 1035 -574 955 -574C882 -574 830 -534 783 -485H780L769 -560H649Z" pathLength="1" style="--trace-delay:0.048s"/><path d="M1568 0H1715V-560H1568ZM1642 -651C1692 -651 1727 -682 1727 -731C1727 -779 1692 -811 1642 -811C1590 -811 1557 -779 1557 -731C1557 -682 1590 -651 1642 -651Z" pathLength="1" style="--trace-delay:0.096s"/><path d="M1966 14C2000 14 2024 8 2041 1L2023 -108C2013 -106 2009 -106 2003 -106C1989 -106 1974 -117 1974 -151V-798H1827V-157C1827 -53 1863 14 1966 14Z" pathLength="1" style="--trace-delay:0.144s"/><path d="M2146 224C2271 224 2331 149 2380 17L2579 -560H2438L2361 -300C2347 -248 2333 -194 2321 -142H2316C2300 -196 2286 -250 2269 -300L2180 -560H2032L2250 -11L2240 23C2224 72 2192 108 2135 108C2122 108 2106 104 2096 101L2069 214C2091 220 2113 224 2146 224Z" pathLength="1" style="--trace-delay:0.192s"/><path d="M2820 0H2968V-320H3248V0H3395V-741H3248V-448H2968V-741H2820Z" pathLength="1" style="--trace-delay:0.288s"/><path d="M3754 14C3894 14 4023 -94 4023 -280C4023 -466 3894 -574 3754 -574C3613 -574 3485 -466 3485 -280C3485 -94 3613 14 3754 14ZM3754 -106C3677 -106 3635 -174 3635 -280C3635 -385 3677 -454 3754 -454C3830 -454 3873 -385 3873 -280C3873 -174 3830 -106 3754 -106Z" pathLength="1" style="--trace-delay:0.336s"/><path d="M4185 14C4237 14 4276 -28 4276 -82C4276 -137 4237 -178 4185 -178C4132 -178 4093 -137 4093 -82C4093 -28 4132 14 4185 14Z" pathLength="1" style="--trace-delay:0.384s"/></svg></span></div><div class="experience-years"><strong>7+</strong><span>年設計實務經驗</span></div><p>我在 Heho 創立初期加入團隊，從品牌視覺、文章首圖到日曆模板，逐步建立日常使用的設計規範。其中，初期設計的日曆模板沿用了約五年。後來也參與人體地圖改版，與企劃及前端團隊合作，完成不同部位與人體系統的圖像設計。</p><p>除了與編輯、業務合作，我也會自己選題、整理資料和撰寫文章，依照內容規劃適合的插畫與圖解。平時主要使用 Illustrator 和 Photoshop，部分電商情境圖也會搭配 AI 輔助製作。</p></div><div class="experience"><h3>工作經歷與學歷</h3><p><strong>醫鼎科技股份有限公司</strong><span>2017.08–2022.10／2024.06–2026.04</span><small>視覺設計師｜健康圖文、品牌模板、主視覺及數位素材</small></p><p><strong>大鐘嬰兒用品股份有限公司</strong><span>2017.01–2017.05</span><small>平面設計師｜文宣、包裝及印刷稿件</small></p><p><strong>南臺科技大學</strong><small>多媒體與電腦娛樂科學系</small></p></div></div></section>
+<section id="about" class="about"><div class="wrap about-grid"><div><p class="kicker">ABOUT ME</p><h2>關於我</h2><div class="hero-identity"><span class="identity-name" role="img" aria-label="Emily Ho."><svg xmlns="http://www.w3.org/2000/svg" viewBox="69 -833 4229 1079" aria-hidden="true"><path d="M91 0H556V-124H239V-322H498V-446H239V-617H545V-741H91Z" pathLength="1" style="--trace-delay:0.000s"/><path d="M649 0H796V-385C835 -428 871 -448 903 -448C957 -448 982 -418 982 -331V0H1128V-385C1168 -428 1204 -448 1236 -448C1289 -448 1314 -418 1314 -331V0H1460V-349C1460 -490 1406 -574 1287 -574C1215 -574 1160 -530 1108 -476C1082 -538 1035 -574 955 -574C882 -574 830 -534 783 -485H780L769 -560H649Z" pathLength="1" style="--trace-delay:0.048s"/><path d="M1568 0H1715V-560H1568ZM1642 -651C1692 -651 1727 -682 1727 -731C1727 -779 1692 -811 1642 -811C1590 -811 1557 -779 1557 -731C1557 -682 1590 -651 1642 -651Z" pathLength="1" style="--trace-delay:0.096s"/><path d="M1966 14C2000 14 2024 8 2041 1L2023 -108C2013 -106 2009 -106 2003 -106C1989 -106 1974 -117 1974 -151V-798H1827V-157C1827 -53 1863 14 1966 14Z" pathLength="1" style="--trace-delay:0.144s"/><path d="M2146 224C2271 224 2331 149 2380 17L2579 -560H2438L2361 -300C2347 -248 2333 -194 2321 -142H2316C2300 -196 2286 -250 2269 -300L2180 -560H2032L2250 -11L2240 23C2224 72 2192 108 2135 108C2122 108 2106 104 2096 101L2069 214C2091 220 2113 224 2146 224Z" pathLength="1" style="--trace-delay:0.192s"/><path d="M2820 0H2968V-320H3248V0H3395V-741H3248V-448H2968V-741H2820Z" pathLength="1" style="--trace-delay:0.288s"/><path d="M3754 14C3894 14 4023 -94 4023 -280C4023 -466 3894 -574 3754 -574C3613 -574 3485 -466 3485 -280C3485 -94 3613 14 3754 14ZM3754 -106C3677 -106 3635 -174 3635 -280C3635 -385 3677 -454 3754 -454C3830 -454 3873 -385 3873 -280C3873 -174 3830 -106 3754 -106Z" pathLength="1" style="--trace-delay:0.336s"/><path d="M4185 14C4237 14 4276 -28 4276 -82C4276 -137 4237 -178 4185 -178C4132 -178 4093 -137 4093 -82C4093 -28 4132 14 4185 14Z" pathLength="1" style="--trace-delay:0.384s"/></svg></span></div><div class="experience-years"><strong>7+</strong><span>年設計實務經驗</span></div><p>累積七年多平面與數位視覺設計經驗，涵蓋品牌識別、資訊圖解、網站專題、電商宣傳與印刷刊物。曾參與品牌初期視覺建立、設計模板與製作規範的制定，兼顧日常產出效率及視覺一致性。</p><p>具備自主選題、資料整理、文章撰寫及圖文規劃經驗，熟悉與編輯、企劃、業務及前端團隊協作。主要使用 Illustrator 與 Photoshop，並視專案需求搭配 AI 輔助製作部分視覺素材。</p></div><div class="experience"><h3>工作經歷與學歷</h3><p><strong>健康數位媒體</strong><span>2017.08–2022.10／2024.06–2026.04</span><small>視覺設計師｜健康圖文、品牌模板、主視覺及數位素材</small></p><p><strong>嬰幼兒用品品牌</strong><span>2017.01–2017.05</span><small>平面設計師｜文宣、包裝及印刷稿件</small></p><p><strong>南臺科技大學</strong><small>多媒體與電腦娛樂科學系</small></p></div></div></section>
 <section class="contact wrap" id="contact"><div><p class="kicker">CONTACT</p><h2>聯絡方式</h2><p>歡迎與我聯繫，洽談工作機會或專案合作。</p></div><div class="contact-actions"><a class="contact-email" href="mailto:hello.emilyho.work@gmail.com">hello.emilyho.work@gmail.com</a><button type="button" id="copy-email" class="button secondary">複製電子郵件</button></div></section>
 </main>
 <main id="archive-view" class="archive wrap" hidden>
@@ -2633,7 +2650,7 @@ html{overflow-x:hidden} @supports(overflow:clip){html{overflow-x:clip}}
  <div class="project-grid" id="project-grid"></div><p id="empty" class="empty" hidden>找不到符合條件的作品。試試其他分類或搜尋字詞。</p>
 </main>
 <main id="detail-view" class="detail wrap" hidden></main>
-<footer class="footer wrap"><div class="footer-contact"><a href="mailto:hello.emilyho.work@gmail.com">hello.emilyho.work@gmail.com</a></div><div class="footer-rights"><strong>版權與閱覽聲明</strong><p>本站作品及其所含圖文、影像等素材之著作權及其他相關權利，歸各原權利人所有。本站僅供個人設計作品展示，除法律另有規定外，未經相關權利人同意，不得擅自下載、重製、修改、轉載、散布或另作他用。</p></div></footer>
+<footer class="footer wrap"><div class="footer-rights"><strong>版權與閱覽聲明</strong><p>本站作品及其所含圖文、影像等素材之著作權及其他相關權利，歸各原權利人所有。本站僅供個人設計作品展示，除法律另有規定外，未經相關權利人同意，不得擅自下載、重製、修改、轉載、散布或另作他用。</p></div></footer>
 <dialog id="lightbox" aria-label="圖片放大瀏覽"><div class="lb-top"><span id="lb-caption"></span><div><button id="lb-prev" type="button" aria-label="上一張">‹</button><button id="lb-next" type="button" aria-label="下一張">›</button><button id="lb-close" type="button" aria-label="關閉圖片">關閉</button></div></div><div class="lb-body"><img id="lb-image" alt=""></div><div id="lb-foot" class="lb-foot" hidden><p id="lb-description" class="lb-description" hidden></p><a id="lb-source" class="button primary" target="_blank" rel="noopener noreferrer">閱讀原文</a></div></dialog>
 <script>const CATEGORY = [
  ['brand','品牌識別','Brand Identity'],
@@ -2663,10 +2680,10 @@ P('solo','自主圖文企劃與健康圖解','content','Heho','自主選題、�
  ]}
  ],{featured:true,cover:['solo','07']}),
 P('herbal','MY HOPE 草本生活週｜電商活動視覺','commerce','希望商城（Heho 相關企業）','以植物元素與主題字體建立自然、生活感的活動主視覺，延伸官網、社群與各裝置版位。','活動視覺、標題與多尺寸行銷素材製作。',[S('活動主視覺','herbal',['01'],'single'),S('行銷版位延伸','herbal',['02','03','04','05'],'mixed')],{featured:true}),
-P('template','Heho 品牌日曆模板','brand','Heho','品牌成立初期建立日曆視覺模板，統一日期、品牌識別、圖文編排與配色規則，兼顧量產及主題彈性。原始模板於 2017–2022 年沿用約五年。','初始模板建立與規格整理；後續團隊改版不列為個人設計成果。',[S('2021 模板實際應用','template',['01','02','03','04'],'grid'),S('原始模板與後續團隊改版對照','template',['01','06'],'grid','後續改版調整日期圖形、配色、圖文配置，仍保留部分原始識別元素。後續改版非本人設計。',['2021 原始模板','後續團隊改版'])],{year:'2017–2022／後續改版參考',featured:true}),
-P('kids','heho親子站','brand','Heho','為 Heho 親子內容網站設計原始品牌識別，並延伸應用於親子衛教桌曆。','原始 Logo 與圖形識別設計；後續品牌改色不列入個人成果。',[S('網站logo','kids',['01','02'],'grid'),S('親子桌曆應用','calendar',['01','02','03'],'grid')],{links:[['品牌網站','https://kids.heho.com.tw/']]}),
+P('template','Heho 品牌日曆模板','brand','Heho','品牌成立初期建立日曆視覺模板，統一日期、品牌識別、圖文編排與配色規則，兼顧量產及主題彈性。原始模板於 2017–2022 年沿用約五年。','初始模板建立與規格整理；後續團隊改版不列為個人設計成果。',[S('2021 日曆範例','template',['01','02','03','04'],'grid'),S('原始模板與後續團隊改版對照','template',['01','06'],'grid','後續改版調整日期圖形、配色、圖文配置，仍保留部分原始識別元素。後續改版非本人設計。',['2021 原始模板','後續團隊改版'])],{year:'2017–2022／後續改版參考',featured:true}),
+P('kids','heho親子站','brand','Heho','為 Heho 親子內容網站設計原始品牌識別，並延伸至親子衛教桌曆。','原始 Logo 與圖形識別設計；後續品牌改色不列入個人成果。',[S('網站logo','kids',['01','02'],'grid'),S('親子桌曆設計','calendar',['01','02','03'],'grid')],{links:[['品牌網站','https://kids.heho.com.tw/']]}),
 P('baseball','Go Baseball 夠棒網','brand','Heho','運用棒球、球棒與動態字樣建立運動媒體的品牌識別，鮮明配色延伸至名片。','Logo、品牌配色與名片設計。',[S('網站logo','baseball',['01'],'single'),S('名片應用','baseball',['02','03'],'grid')],{links:[['夠棒網','https://gobaseball.gogoal.com.tw']]}),
-P('journal','Heho 健康專刊識別','brand','Heho','以書本翻頁與葉片意象結合，呼應閱讀、健康與成長，並延伸至不同主題的健康專刊，建立系列出版品的一致品牌辨識。','專刊 Logo 設計。',[S('品牌識別','journal',['01'],'single')],{links:[['出版品實際應用','https://myhope.com.tw/brand-heho']]}),
+P('journal','Heho 健康專刊識別','brand','Heho','以書本翻頁與葉片意象結合，呼應閱讀、健康與成長，並用於不同主題的健康專刊，建立系列出版品的一致品牌辨識。','專刊 Logo 設計。',[S('品牌識別','journal',['01'],'single')],{links:[['系列出版品','https://myhope.com.tw/brand-heho']]}),
 P('calendar','2021 育兒的魔法穴道桌曆','print','Heho','結合親子衛教插畫與月曆記事，設計 12 個月份的一致圖文風格。','整體視覺、插畫、內容企劃與排版。',[S('桌曆 Mockup','calendar',['01','02','03'],'mixed'),S('精選月份版面','calendar',['p02','p03','p06','p07','p12','p13','p18','p19','p24','p25'],'grid')],{year:'2021'}),
 P('poster','亞東醫院｜骨質疏鬆衛教易拉展','print','Heho','將骨質疏鬆的衛教資訊轉為三張大型圖解，讓讀者在活動現場快速理解重點。','圖解、插圖與易拉展排版設計。',[S('三款衛教圖解','poster',['01','02','03'],'three'),S('活動現場','poster',['04','05'],'grid','同事拍攝活動當天布展照片')]),
 P('summer','夏季養生大作戰','digital','Heho','以清爽配色與插畫呈現夏季健康照護議題，規劃初步專題網頁版面。','主視覺、標題、相關插畫及初步版面設計；細部由前端設計師調整。',[S('主視覺','summer',['01'],'single'),S('初步版面','summer',['02'],'long')],{links:[['醫學專區','https://heho.com.tw/medical-feature-stories']]}),
@@ -2689,8 +2706,8 @@ P('drink','新百祿商品活動圖','commerce','希望商城（Heho 相關企�
 P('lutein','視晶明 DX｜產品廣告與介紹頁','commerce','希望商城（Heho 相關企業）','延伸保健食品包裝色彩，整合商品特色、成分及使用情境，製作多版位宣傳和商品詳情頁。','商品視覺與介紹長圖；部分詳情圖素材透過 AI 生成輔助。',[S('新品主視覺','lutein',['01'],'single'),S('多版位延伸','lutein',['02','03','04'],'three'),{...S('商品介紹長圖','lutein',['05'],'commerce-long','部分視覺素材運用 AI 輔助生成。'),breaks:[0,934,2048]}]),
 P('salmon','鮭密紅蚓激酶 PLUS｜產品廣告與介紹頁','commerce','希望商城（Heho 相關企業）','延續商品紅色系與波浪元素，發展宣傳版型與商品介紹長圖。','商品素材整合、版面設計；情境照片與商品角度變化使用 AI 輔助。',[S('商品主視覺','salmon',['01'],'single'),S('多版位延伸','salmon',['02','03','04'],'three','限時動態的商品角度運用 AI 輔助。'),{...S('商品介紹長圖','salmon',['05'],'commerce-long','情境照片使用 AI 輔助生成。'),breaks:[0,594,1450,2048]}]),
 P('hello','佐撇子｜品牌吉祥物與世界哈囉日','social','獨立接案','原創品牌吉祥物，結合各國問候方式、服飾與趣味情境，維持品牌角色的辨識度。','吉祥物原創設計、角色插畫與節日主題視覺、FB／IG 拆圖設計。',[S('節日主題圖','hello',['01'],'single'),S('Instagram 三格','hello',['02','03','04'],'strip')],{year:'2022–2023 · 無 AI',featured:true}),
-P('newyear','佐撇子｜春節賀圖','social','獨立接案','以傳統日曆為發想，延伸除夕至初五的六款賀圖，配合每日社群發布。','原創吉祥物應用、情境插畫、系列版型設計。',[S('除夕至初五','newyear',['01','02','03','04','05','06'],'three')],{year:'2023 · 無 AI'}),
-P('webqa','佐撇子｜網頁製作疑難雜症','social','獨立接案','以角色與問答式版型進行知識圖文設計，依 FB／IG 特性重新配置。','角色應用、資訊視覺化、跨平台社群版型。',[S('Facebook 封面','webqa',['01'],'single'),S('Facebook 及 IG 拆圖','webqa',['02','03','04','05'],'grid'),S('Q&A 圖文','webqa',['06','07','08','09'],'grid')],{year:'2022–2023 · 無 AI'}),
+P('newyear','佐撇子｜春節賀圖','social','獨立接案','以傳統日曆為發想，延伸除夕至初五的六款賀圖，配合每日社群發布。','原創吉祥物節慶造型、情境插畫、系列版型設計。',[S('除夕至初五','newyear',['01','02','03','04','05','06'],'three')],{year:'2023 · 無 AI'}),
+P('webqa','佐撇子｜網頁製作疑難雜症','social','獨立接案','以角色與問答式版型進行知識圖文設計，依 FB／IG 特性重新配置。','角色插畫、資訊視覺化、跨平台社群版型。',[S('Facebook 封面','webqa',['01'],'single'),S('Facebook 及 IG 拆圖','webqa',['02','03','04','05'],'grid'),S('Q&A 圖文','webqa',['06','07','08','09'],'grid')],{year:'2022–2023 · 無 AI'}),
 P('sysqa','佐撇子｜系統客製 FAQ','social','獨立接案','以問答圖文及色彩分類呈現系統客製服務常見問題，維持系列一致性。','視覺設計、品牌吉祥物延伸及 FB／IG 版面。',[S('Facebook 與 Instagram','sysqa',['01','02','03','04'],'grid'),S('問答圖卡','sysqa',['05','06','07','08'],'grid')],{year:'2022–2023 · 無 AI'}),
 P('zero','佐撇子｜台灣零碳協會網站成果展示','social','獨立接案','延續既有網站自然意象，將網頁畫面與裝置 Mockup 整合成社群展示。','網站案例視覺包裝、Mockup 與社群素材；原網站由佐撇子設計。',[S('Facebook 與 Instagram','zero',['fb1','fb2','fb3','fb4','fb5','03','04','05'],'social-pair73')],{year:'2022–2023 · 無 AI'}),
 P('peanut','佐撇子｜阿丹蒸花生','social','獨立接案','以客戶提供的包裝平面完稿進行立體商品合成、光影與情境處理，延伸為 FB／IG 展示。','Mockup 合成、情境後製及社群視覺；原始包裝由佐撇子設計。',[S('Facebook 與 Instagram','peanut',['01','02','03','04','05','06'],'social-pair73')],{year:'2022–2023 · 無 AI'}),
@@ -2701,16 +2718,16 @@ P('dm','鋅合金壓鑄產品 DM','print','獨立接案','依企業指定的色�
 P('scar','除疤凝膠產品海報','campaign','獨立接案','依臉部疤痕與剖腹產疤痕兩種不同訴求設計視覺。','產品海報視覺與排版。',[S('產品海報','legacy',['34','35'],'grid','為保護隱私，海報中涉及私人資訊的部分已進行遮蔽處理。',['臉部疤痕護理｜以人物表情與臉部局部特寫呈現使用情境，搭配產品特色圖示。','剖腹產疤痕護理｜以腹部疤痕情境與品牌綠色為主，整合產品圖及護理特色。'])])
 ];
 
-const captureNote='2026.12.23 擷取自實際上線網站，僅呈現作品應用情境。';
+const captureNote='2026.12.23 擷取自實際上線網站，供設計成果參考。';
 const appliedSections = {
-  cancer:[S('上線專區與論壇現場','live',['cancer','cancer-event'],'wide',captureNote+' 現場照片由活動單位拍攝；完整網頁由前端團隊完成。',['專區主視覺實際應用','論壇現場花絮（主視覺與講者素材）'])],
-  kids:[S('品牌識別實際應用','live',['kids'],'single',captureNote+' 現行 Logo 已由後續團隊改色；本人負責原始識別。',['Heho 親子網站｜現行品牌配色'])],
-  baseball:[S('品牌識別實際應用','live',['baseball'],'single',captureNote+' 展示原始 Logo 在網站中的應用，非本人設計的網頁版面。',['夠棒網首頁'])],
-  journal:[S('專刊 Logo 實際應用','books',['aging','female','kids','prevention'],'books','來源：希望商城實際出版品商品圖。僅展示本人設計的專刊識別在各刊物封面的應用，不代表本人設計所有封面。',['健康慢老專刊','女性健康專刊','親子專刊','防疫專刊'])],
+  cancer:[S('上線專區與論壇現場','live',['cancer','cancer-event'],'wide',captureNote+' 現場照片由活動單位拍攝；完整網頁由前端團隊完成。',['專區上線畫面','論壇現場花絮（主視覺與講者素材）'])],
+  kids:[S('品牌網站上線畫面','live',['kids'],'single',captureNote+' 現行 Logo 已由後續團隊改色；本人負責原始識別。',['Heho 親子網站｜現行品牌配色'])],
+  baseball:[S('品牌網站上線畫面','live',['baseball'],'single',captureNote+' 展示原始 Logo 的網站呈現，非本人設計的網頁版面。',['夠棒網首頁'])],
+  journal:[S('專刊 Logo 與系列封面','books',['aging','female','kids','prevention'],'books','來源：希望商城實際出版品商品圖。僅展示本人設計的專刊識別在各刊物封面的呈現，不代表本人設計所有封面。',['健康慢老專刊','女性健康專刊','親子專刊','防疫專刊'])],
   summer:[S('實際上線專區','live',['summer'],'single',captureNote+' 主視覺及初步版面由本人設計，網頁細節由前端團隊完成。',['夏季養生大作戰｜上線頁面'])],
-  aging:[S('實際上線專區','live',['aging'],'single',captureNote+' 主視覺、標題與局部素材為本人設計；完整頁面非本人獨立完成。',['健康老化專區｜主視覺與插畫應用'])],
-  kgc:[S('活動頁實際應用','live',['kgc'],'single',captureNote+' 2022 年活動已結束；截圖僅展示本人視覺素材的應用。',['正官庄試飲活動頁'])],
-  video:[S('影音封面實際上架','live',['pet'],'single',captureNote+' 展示名人寵毛孩節目系列的封面應用。',['Heho Pets｜名人寵毛孩']),S('名人 Q&A 實際上架','live',['video'],'single',captureNote,['Heho 名人 Q&A'])],
+  aging:[S('實際上線專區','live',['aging'],'single',captureNote+' 主視覺、標題與局部素材為本人設計；完整頁面非本人獨立完成。',['健康老化專區｜主視覺與插畫'])],
+  kgc:[S('活動頁上線畫面','live',['kgc'],'single',captureNote+' 2022 年活動已結束；截圖僅展示本人製作的視覺素材。',['正官庄試飲活動頁'])],
+  video:[S('影音封面實際上架','live',['pet'],'single',captureNote+' 展示名人寵毛孩節目系列的上架封面。',['Heho Pets｜名人寵毛孩']),S('名人 Q&A 實際上架','live',['video'],'single',captureNote,['Heho 名人 Q&A'])],
 };
 for(const p of projects){ if(appliedSections[p.id]) p.sections.push(...appliedSections[p.id]); }
 const latestBodymap=projects.find(p=>p.id==='bodymap');
@@ -2794,7 +2811,7 @@ body.role='人體與器官插圖繪製、素材選用與調整、視覺風格統
 body.sections[0].description='點選人體部位，即可查看相關疾病與健康資訊。';
 const bodyLive=body.sections.shift();
 body.sections.unshift({layout:'body-layers',title:'人體系統與分層視覺'},{layout:'body-stats',title:'2022 改版規模'});
-body.sections.push({layout:'body-states',title:'色彩與狀態設計'},{layout:'body-icons',title:'部位與器官圖像設計'},bodyLive); bodyLive.title='實際網站應用';
+body.sections.push({layout:'body-states',title:'色彩與狀態設計'},{layout:'body-icons',title:'部位與器官圖像設計'},bodyLive); bodyLive.title='網站上線畫面';
 const forum=projectById('cancer');delete forum.links;
 forum.sections=[
  {...S('活動主視覺與素材','cancer',['01','ticket','04','roll','06'],'composition','',['活動主視覺','方形 Banner','主講人介紹模板','易拉展','邀請函']),peek:true},
@@ -2871,7 +2888,7 @@ calendarTemplate.desc='';
 calendarTemplate.cover=['template','01'];
 calendarTemplate.sections=[
  {...S('日曆模板設計規範','template',['guide'],'calendar-system'),seasons:[['春','春分後','#91c224'],['夏','夏至後','#00a1c0'],['秋','秋分後','#ec7346'],['冬','冬至後','#73a8cc']]},
- S('日曆模板｜2021 實際應用','template',['01','02','03','04'],'calendar-four','依日常主題替換照片及文字，維持日期、品牌識別、圖文編排與配色的一致性。'),
+ S('日曆模板｜2021 範例','template',['01','02','03','04'],'calendar-four','依日常主題替換照片及文字，維持日期、品牌識別、圖文編排與配色的一致性。'),
  S('後續團隊改版','template',['07','06','08'],'calendar-four','僅展示與原始模板差異較明顯的版型；後續改版非本人設計。')
 ];
 
@@ -2924,8 +2941,8 @@ const roleCopy={
  lutein:'新品主視覺、各版位素材及商品介紹長圖；部分圖像由 AI 輔助製作。',
  salmon:'商品素材整合、廣告版型及介紹長圖；情境照片及產品角度透過 AI 輔助。',
  hello:'原創品牌吉祥物、角色插畫與節日主題視覺，延伸 Facebook 及 Instagram 版型。',
- newyear:'原創吉祥物的節慶應用、情境插畫與除夕至初五的系列版型。',
- webqa:'品牌角色應用、問答式資訊圖解與 Facebook／Instagram 版面設計。',
+ newyear:'原創吉祥物節慶造型、情境插畫與除夕至初五的系列版型。',
+ webqa:'品牌角色插畫、問答式資訊圖解與 Facebook／Instagram 版面設計。',
  sysqa:'品牌角色延伸、FAQ 資訊圖卡及雙平台社群版型。',
  zero:'將佐撇子提供的網站成果整合為裝置 Mockup 與社群素材；原網站非本人設計。',
  peanut:'以佐撇子提供的包裝完稿製作立體情境 Mockup、光影後製與社群視覺；原包裝非本人設計。',
@@ -3010,13 +3027,13 @@ assets.nuts.home34={src:"assets/images/e76addcdd622ed39.webp",w:1254,h:759};
 const get=(g,i)=>assets[g]?.[i];
 
 // Curated archive order; preserve grouped projects and all existing assets.
-const projectCopy59={"template": ["每天更換主題和照片，日期與品牌標誌仍留在固定位置。這套日曆模板從 2017 年沿用到 2022 年，約五年。", "我訂出日期、字體與圖文的編排規則，並規劃四季、節日及灰階版本。"], "baseball": ["從棒球縫線到傾斜的英文字樣，讓讀者在網站頁首或一張名片上，都能認出這個棒球媒體。", "設計網站 Logo、選定品牌色，並完成名片正反面的編排。網站截圖用來展示識別的實際應用。"], "kids": ["環抱的圖形呼應親子相依的意象。延伸到親子衛教桌曆時，網站識別也成為封面的一部分。", "我設計標誌、字樣組合與品牌配色，並將識別延伸到親子桌曆。"], "journal": ["翻頁的書本結合葉片，把閱讀與健康放進同一個標誌。不同專刊有各自的封面主題，刊頭則保留共同的辨識特徵。", "我設計專刊標誌、字樣組合與識別配色。"], "bodymap": ["讀者可以從人體部位一路查到器官與相關疾病。圖像依系統分層，搭配不同配色，區分瀏覽與選取狀態。", "我和企劃、前端團隊討論查詢流程，繪製各版人體、器官與系統圖，並設計不同選取狀態的配色。"], "cancer": ["一道從門後延伸出來的光，呼應癌症治療的「新曙光」。從報名橫幅到會場背板，門、光線和主標題串起整場論壇。", "我設計論壇主視覺與標題字，規劃專區初版版面，並製作講者圖卡、邀請函、背板和易拉展。網頁細節由前端設計師完成。"], "summer": ["夏季養生專題以明亮配色和插畫帶出季節感。從方形圖到狹長橫幅，保留主題字，重新安排插畫的位置。", "繪製插畫、設計主題字與各尺寸宣傳圖，並提供專題網頁初版設計稿。後續頁面由前端設計師調整。"], "emergency": ["急診專題涵蓋救護流程、症狀辨識與統計資料。我用連續插圖拆解救護流程，再用圖表比較急診數據。", "我設計系列配色及版面，製作文章首圖、內文插畫、救護示意圖、統計圖表與影音封面。"], "aging": ["以生活化的人物動作和暖色插畫呈現高齡健康議題。專區橫幅、方形圖卡和專家介紹各有不同的閱讀重點。", "我負責主題字、人物插畫、主視覺及跨裝置的專家小卡。前端團隊負責網頁製作。"], "solo": ["同樣是健康知識，有些題目適合一張圖並排比較，有些需要拆成幾個步驟。這裡收錄兩組完整圖文企劃和六則單篇圖解。", "我負責選題、蒐集資料、撰寫文章與繪圖，再依讀者的問題規劃每張圖的重點。"], "ab": ["兩組各四張的圖解，一組談腸道菌群與好菌存活率，另一組從樂齡營養談腸道健康。品牌角色貫穿兩個系列。", "我依客戶與編輯提供的稿件，規劃每組四張圖的閱讀順序，設計角色插畫與標題。"], "matthew": ["從日常飲食情境切入，接著比較益生菌種類、解讀營養標示，最後整理產品特色。四張圖沿用同一組綠色標題和人物插畫。", "我將客戶與編輯的文字拆成情境、分類與產品說明，分別用人物插畫、分格圖表和商品註解呈現。"], "parkinson": ["五個病程階段用一排人物姿勢呈現，藥效隨時間的變化則用曲線對照。兩種畫法分別處理「身體怎麼變」和「藥效如何隨時間變化」。", "依客戶提供的衛教內容，繪製人物動作與症狀圖示，編排病程、藥效及不同年齡族群的比較圖。"], "acne": ["四張衛教圖分別說明治療原理、服用注意事項、副作用與藥品比較。從皮膚剖面到對照表，依內容選擇不同的圖解方式。", "我將稿件整理成圖說，繪製皮膚構造與生活情境插畫，再以表格呈現藥品差異。"], "nuts": ["希望商城初期開發的堅果品牌。近拍呈現堅果的色澤與質地，搭配包裝和商品情境，讓商品頁與紙本廣告各有適合的畫面。", "我參與品牌初期企劃與包裝設計，從布景、攝影、修圖到商品長圖與專刊廣告都由我完成。後續改版由其他人負責。"], "herbal": ["用植物圖案圍繞活動名稱，讓讀者在桌機和手機上都能一眼看見「草本生活週」。", "設計活動字樣與主視覺，依手機官網、社群貼文、限時動態及活動介紹頁的比例重新安排圖文。"], "salmon": ["沿用商品包裝的紅色與波浪線條，串起廣告主圖、商品情境和長頁中的各段介紹。", "我整合商品素材，設計廣告及詳情頁。部分情境照及限時動態中的商品角度使用 AI 輔助製作。"], "lutein": ["新品宣傳沿用包裝色彩，主圖先帶出品名與產品外觀，詳情頁再依序介紹成分、特色和使用情境。", "設計上市主視覺、商城推薦圖、限時動態及商品介紹長圖。部分情境圖使用 AI 輔助製作。"], "drink": ["方形貼文、直式限時動態和文章橫幅都以商品包裝為主角。商品和優惠文字隨著畫面比例重新安排。", "我負責商品圖合成、活動標題及優惠資訊編排，完成三種刊登尺寸。"], "children": ["用童趣字樣和鮮明色塊帶出兒童節贈品活動，將活動期間與參加條件集中在主標題下方。", "設計節慶主圖與贈品資訊，依商城桌機版、手機版及社群版位調整圖文比例。"], "mother": ["以親子插畫和粉色背景點出母親節，官網橫幅並列三組優惠，方便比較商品與價格。", "我規劃標題、商品與價格的閱讀順序，製作官網橫幅、活動介紹圖與社群貼文。"], "member": ["將三項會員優惠分成獨立色塊，方便讀者查找適用條件。", "規劃活動標題、優惠分區與配色，依橫幅和直式畫面的寬度調整各區排列。"], "chubb": ["同一項營養師服務，第一版放大「免費 30 天」，第二版突出「一對一」諮詢。", "我設計兩套廣告主圖，分別調整人物、標題和招募資訊的比重，再製作方形、直式及小尺寸廣告。"], "banners": ["依各品牌需求，分別以商品、人物或活動標題作為橫幅焦點。", "依各品牌提供的照片、產品圖與文案，完成影像合成、標題設計和數位廣告排版。"], "kgc": ["會員試飲活動從電子報延伸到活動專區，將商品外觀、試飲情境與參加資訊串在一起。", "製作活動電子報、網站橫幅，以及活動專區使用的宣傳圖像。"], "scar": ["同一款除疤產品分別對應臉部與剖腹產疤痕。兩張海報用不同人物和畫面焦點，讓讀者辨認各自關心的情境。", "我依臉部與剖腹產疤痕兩種情境選擇畫面重點，編排產品、標題與內文。"], "training": ["以醫療科技意象設計招生廣告，並延伸至課程介紹頁。", "設計招生主視覺與網頁版面，並完成首頁蓋板、Facebook 貼文及文章橫幅。"], "diabetes": ["專刊以章節色彩區分主題，穿插圖表與插畫，讓讀者在醫師及專家的長篇文章中找到重點。", "我負責整體視覺、封面、文章編排與內文圖解。封底及廣告頁由其他設計者完成。"], "calendar": ["桌曆一面以親子插畫介紹每月的穴道照護主題，另一面留給家庭記事，搭配吉祥物小語，讓衛教內容融入日常。", "參與全年內容企劃，負責整體視覺、親子衛教插畫與雙面桌曆編排。"], "dm": ["金屬零件的輪廓與表面反光是這份雙語 DM 的重點。頁面並列拍攝原圖和後製成果，可對照細節如何呈現在印刷版面上。", "我親自拍攝鋅合金零件，完成去背與影像後製，再依企業指定色系編排產品照和中英文說明。"], "school": ["將教師提供的年度計畫、成果紀錄和照片整理成教學卓越獎審查專刊。公開版保留完整頁序，並模糊處理可辨識的人像與姓名。", "我規劃全書版面，編排封面、目錄和內頁並製作圖表。封面插畫及部分手繪素材出自學生。"], "poster": ["三張易拉展用大型標題搭配衛教圖解，讓讀者從遠處先辨認骨質疏鬆的主題，走近再閱讀細節。", "我整理衛教資訊、繪製插畫，並依直式展架的尺寸配置標題、圖說與閱讀順序。"], "printads": ["收錄刊登於 Heho 專刊的品牌廣告。各頁分別以服務資訊、人物或商品為主角，配合紙本閱讀距離安排細節。", "我依合作品牌的文案挑選視覺重點，整合照片與圖像，完成標題、說明及品牌資訊的版面設計。"], "hello": ["同一個吉祥物，在年節賀圖裡換上不同造型，在網站製作問答裡則擔任解說角色。系列涵蓋每日賀圖、問答卡與 Instagram 三格貼文。", "我設計原創吉祥物，繪製節慶造型與情境插畫，再分別編排 Facebook 貼文與 Instagram 連圖。"], "peanut": ["以光影和透視呈現包裝的立體感，再把完整畫面拆成三張 Instagram 貼文。", "佐撇子提供包裝完稿，我負責立體合成、光影後製與社群版面設計。"], "zero": ["將網站畫面放進不同裝置的展示圖，沿用原站的自然意象，讓完整貼文和三格版面都看得出網站特色。", "我將佐撇子提供的網站畫面合成至不同裝置，製作 Facebook 多圖貼文與 Instagram 三格連圖。"], "video": ["寵物訪談、生活人物專訪與快問快答各有一套封面。固定台標與標題的位置，替換來賓照片後仍能看出所屬系列。", "設計節目台標與可重複使用的影片封面模板；未參與拍攝或剪輯。"], "toy": ["外牆以色塊區分玩具、童書與生活百貨，社群素材則包含萬聖節活動及春節營業公告。", "我負責店面外牆看板的圖文配置與分區配色，也為社群製作節慶活動圖和營業時間公告。"]};
+const projectCopy59={"template": ["每天更換主題和照片，日期與品牌標誌仍留在固定位置。這套日曆模板從 2017 年沿用到 2022 年，約五年。", "建立日期、字體與圖文編排規範，規劃四季、節日及灰階模板。"], "baseball": ["從棒球縫線到傾斜的英文字樣，讓讀者在網站頁首或一張名片上，都能認出這個棒球媒體。", "設計網站 Logo、品牌配色與名片正反面；網站截圖僅展示識別，未參與網頁版面設計。"], "kids": ["環抱的圖形呼應親子相依的意象。延伸到親子衛教桌曆時，網站識別也成為封面的一部分。", "設計原始標誌、字樣組合與品牌配色，並延伸至親子桌曆；現行品牌配色由後續團隊調整。"], "journal": ["翻頁的書本結合葉片，把閱讀與健康放進同一個標誌。不同專刊有各自的封面主題，刊頭則保留共同的辨識特徵。", "設計專刊標誌、字樣組合與識別配色；不包含各刊物的全部封面設計。"], "bodymap": ["讀者可以從人體部位一路查到器官與相關疾病。圖像依系統分層，搭配不同配色，區分瀏覽與選取狀態。", "與企劃、前端團隊討論查詢流程，繪製各版人體、器官及系統素材，規劃選取狀態配色；不含程式開發。"], "cancer": ["一道從門後延伸出來的光，呼應癌症治療的「新曙光」。從報名橫幅到會場背板，門、光線和主標題串起整場論壇。", "設計論壇主視覺與標題字、規劃專區初版版面，製作講者圖卡、邀請函、背板及易拉展；網頁細節由前端設計師完成。"], "summer": ["夏季養生專題以明亮配色和插畫帶出季節感。從方形圖到狹長橫幅，保留主題字，重新安排插畫的位置。", "繪製插畫、設計主題字與各尺寸宣傳圖，並提供專題網頁初版設計稿。後續頁面由前端設計師調整。"], "emergency": ["急診專題涵蓋救護流程、症狀辨識與統計資料，透過連續插圖拆解救護步驟，並以圖表呈現急診數據。", "規劃系列配色與版面，製作文章首圖、內文插畫、救護示意圖、統計圖表及影音封面。"], "aging": ["以生活化的人物動作和暖色插畫呈現高齡健康議題。專區橫幅、方形圖卡和專家介紹各有不同的閱讀重點。", "設計主題字、人物插畫、主視覺及跨裝置專家小卡；完整網頁由前端團隊製作。"], "solo": ["同樣是健康知識，有些題目適合一張圖並排比較，有些需要拆成幾個步驟。這裡收錄兩組完整圖文企劃和六則單篇圖解。", "自主選題、蒐集資料、撰寫文章與規劃資訊層級，依內容需求繪製插畫及圖解。"], "ab": ["兩組各四張的圖解，一組談腸道菌群與好菌存活率，另一組從樂齡營養談腸道健康。品牌角色貫穿兩個系列。", "依客戶與編輯提供的稿件規劃系列圖解的閱讀順序，設計角色插畫與標題。"], "matthew": ["從日常飲食情境切入，接著比較益生菌種類、解讀營養標示，最後整理產品特色。四張圖沿用同一組綠色標題和人物插畫。", "依客戶與編輯提供的文字整理情境、分類及商品資訊，製作人物插畫、分格圖表與商品註解。"], "parkinson": ["以人物姿勢呈現五個病程階段，並用曲線對照藥效隨時間的變化，分別說明症狀演變及藥效差異。", "依客戶提供的衛教內容，繪製人物動作與症狀圖示，編排病程、藥效及不同年齡族群的比較圖。"], "acne": ["四張衛教圖分別說明治療原理、服用注意事項、副作用與藥品比較。從皮膚剖面到對照表，依內容選擇不同的圖解方式。", "整理稿件重點與圖說，繪製皮膚構造、生活情境插畫及藥品比較表。"], "nuts": ["希望商城初期開發的堅果品牌。近拍呈現堅果的色澤與質地，搭配包裝和商品情境，讓商品頁與紙本廣告各有適合的畫面。", "參與品牌初期企劃及包裝設計，負責布景、商品攝影、影像後製、商品長圖與專刊廣告；後續改版未參與。"], "herbal": ["用植物圖案圍繞活動名稱，讓讀者在桌機和手機上都能一眼看見「草本生活週」。", "設計活動字樣與主視覺，依手機官網、社群貼文、限時動態及活動介紹頁的比例重新安排圖文。"], "salmon": ["沿用商品包裝的紅色與波浪線條，串起廣告主圖、商品情境和長頁中的各段介紹。", "整合商品素材、設計廣告與詳情頁；部分情境照及限時動態商品角度使用 AI 輔助製作。"], "lutein": ["新品宣傳沿用包裝色彩，主圖先帶出品名與產品外觀，詳情頁再依序介紹成分、特色和使用情境。", "設計上市主視覺、商城推薦圖、限時動態及商品介紹長圖。部分情境圖使用 AI 輔助製作。"], "drink": ["方形貼文、直式限時動態和文章橫幅都以商品包裝為主角。商品和優惠文字隨著畫面比例重新安排。", "完成商品圖合成、活動標題及優惠資訊編排，製作三種刊登尺寸。"], "children": ["用童趣字樣和鮮明色塊帶出兒童節贈品活動，將活動期間與參加條件集中在主標題下方。", "設計節慶主圖與贈品資訊，依商城桌機版、手機版及社群版位調整圖文比例。"], "mother": ["以親子插畫和粉色背景點出母親節，官網橫幅並列三組優惠，方便比較商品與價格。", "規劃標題、商品與價格的閱讀順序，製作官網橫幅、活動介紹圖及社群貼文。"], "member": ["將三項會員優惠分成獨立色塊，方便讀者查找適用條件。", "規劃活動標題、優惠分區與配色，依橫幅和直式畫面的寬度調整各區排列。"], "chubb": ["同一項營養師服務，第一版放大「免費 30 天」，第二版突出「一對一」諮詢。", "設計兩套廣告主視覺，調整人物、標題與招募資訊的比重，延伸方形、直式及小尺寸廣告。"], "banners": ["依各品牌需求，分別以商品、人物或活動標題作為橫幅焦點。", "依各品牌提供的照片、產品圖與文案，完成影像合成、標題設計和數位廣告排版。"], "kgc": ["會員試飲活動從電子報延伸到活動專區，將商品外觀、試飲情境與參加資訊串在一起。", "製作活動電子報、網站橫幅，以及活動專區使用的宣傳圖像。"], "scar": ["同一款除疤產品分別對應臉部與剖腹產疤痕。兩張海報用不同人物和畫面焦點，讓讀者辨認各自關心的情境。", "依臉部與剖腹產疤痕兩種情境規劃海報重點，整合產品、標題及內文。"], "training": ["以醫療科技意象設計招生廣告，並延伸至課程介紹頁。", "設計招生主視覺與網頁版面，並完成首頁蓋板、Facebook 貼文及文章橫幅。"], "diabetes": ["專刊以章節色彩區分主題，穿插圖表與插畫，讓讀者在醫師及專家的長篇文章中找到重點。", "負責整體視覺、封面、文章編排及內文圖解；封底與廣告頁由其他設計者完成。"], "calendar": ["桌曆一面以親子插畫介紹每月的穴道照護主題，另一面留給家庭記事，搭配吉祥物小語，讓衛教內容融入日常。", "參與全年內容企劃，負責整體視覺、親子衛教插畫與雙面桌曆編排。"], "dm": ["金屬零件的輪廓與表面反光是這份雙語 DM 的重點。頁面並列拍攝原圖和後製成果，可對照細節如何呈現在印刷版面上。", "實拍鋅合金零件、完成去背與影像後製，依指定色系編排產品照及中英文說明。"], "school": ["將教師提供的年度計畫、成果紀錄和照片整理成教學卓越獎審查專刊。公開版保留完整頁序，並模糊處理可辨識的人像與姓名。", "規劃全書視覺、編排封面、目錄及內頁，製作資訊圖表；封面插畫及部分手繪素材出自學生。"], "poster": ["三張易拉展用大型標題搭配衛教圖解，讓讀者從遠處先辨認骨質疏鬆的主題，走近再閱讀細節。", "整理衛教資訊、繪製插畫，依直式展架尺寸配置標題、圖說及閱讀順序。"], "printads": ["收錄刊登於 Heho 專刊的品牌廣告。各頁分別以服務資訊、人物或商品為主角，配合紙本閱讀距離安排細節。", "依合作品牌文案整合照片、圖像及標題，完成紙本廣告的資訊編排。"], "hello": ["同一個吉祥物，在年節賀圖裡換上不同造型，在網站製作問答裡則擔任解說角色。系列涵蓋每日賀圖、問答卡與 Instagram 三格貼文。", "原創吉祥物設計、節慶造型與情境插畫，依 Facebook 與 Instagram 的版位製作系列素材。"], "peanut": ["以光影和透視呈現包裝的立體感，再把完整畫面拆成三張 Instagram 貼文。", "依佐撇子提供的包裝完稿進行立體合成、光影後製及社群版面設計；原包裝非本人設計。"], "zero": ["將網站畫面放進不同裝置的展示圖，沿用原站的自然意象，讓完整貼文和三格版面都看得出網站特色。", "依佐撇子提供的網站畫面製作裝置合成、Facebook 多圖貼文與 Instagram 三格連圖；原網站非本人設計。"], "video": ["寵物訪談、生活人物專訪與快問快答各有一套封面。固定台標與標題的位置，替換來賓照片後仍能看出所屬系列。", "設計節目台標與可重複使用的影片封面模板；未參與拍攝或剪輯。"], "toy": ["外牆以色塊區分玩具、童書與生活百貨，社群素材則包含萬聖節活動及春節營業公告。", "規劃店面外牆看板的圖文配置與分區配色，製作節慶活動及營業時間公告。"]};
 for(const p of projects){
  const copy=projectCopy59[p.id];if(copy)[p.desc,p.role]=copy;
  if(p.id==='kids')p.title='Heho 親子站';
  for(const part of p.sections){
  if(part.caption)part.caption=part.caption.replace('同一套主視覺，依各版位尺寸及閱讀情境重新配置。','').replace('因應各版面尺寸重新配置。','').trim();
- if(part.title==='多版位尺寸延伸')part.title=({chubb:'廣告版位延伸',herbal:'商城與社群版位',salmon:'商城與社群版位',lutein:'新品推薦版位',training:'招生廣告',mother:'商品與優惠版位',children:'活動宣傳版位',member:'會員優惠版位'})[p.id]||'延伸應用';
+ if(part.title==='多版位尺寸延伸')part.title=({chubb:'廣告版位延伸',herbal:'商城與社群版位',salmon:'商城與社群版位',lutein:'新品推薦版位',training:'招生廣告',mother:'商品與優惠版位',children:'活動宣傳版位',member:'會員優惠版位'})[p.id]||'延伸設計';
  }
 }
 projectById('scar').sections[0].layout='ad-captions';
@@ -3032,9 +3049,9 @@ clientGroup.title='品牌合作圖解';
 clientGroup.subtitle='產品介紹與疾病衛教 · 共 4 件';
 const portfolioNames={
 template:['Heho 品牌日曆','四季與節慶日曆模板'],
-baseball:['Go Baseball 夠棒網','品牌識別、網站應用與名片設計'],
-kids:['Heho 親子站','品牌識別、網站應用與親子桌曆'],
-journal:['Heho 健康專刊','專刊標誌與刊物封面應用'],
+baseball:['Go Baseball 夠棒網','品牌識別、網站 Logo 與名片設計'],
+kids:['Heho 親子站','品牌識別與親子桌曆'],
+journal:['Heho 健康專刊','專刊標誌與系列刊物'],
 bodymap:['人體地圖','人體、器官及系統視覺設計'],
 cancer:['癌症新曙光論壇','論壇主視覺、專區版面與活動素材'],
 summer:['夏季養生大作戰','活動主視覺與專題版面設計'],
@@ -3078,7 +3095,7 @@ const archiveRank=p=>{const i=archiveOrder.indexOf(p.id);return i<0?archiveOrder
 projects.sort((a,b)=>archiveRank(a)-archiveRank(b));
 clientProjects.sort((a,b)=>archiveRank(a)-archiveRank(b));
 
-const cover=p=>{if(['children','mother'].includes(p.id)){const candidates=p.sections.flatMap(t=>(t.ids||[]).map(i=>get(t.group,i))).filter(a=>a&&a.w>=300&&a.h>=200);if(candidates.length)return candidates.sort((a,b)=>Math.abs(Math.log(a.w/a.h/1.5))-Math.abs(Math.log(b.w/b.h/1.5)))[0];}return p.cover?get(...p.cover):get(p.sections[0].group,p.sections[0].ids[0]);};
+const cover=p=>{if(p.id==='cancer')return get('cancer','wide54');if(['children','mother'].includes(p.id)){const candidates=p.sections.flatMap(t=>(t.ids||[]).map(i=>get(t.group,i))).filter(a=>a&&a.w>=300&&a.h>=200);if(candidates.length)return candidates.sort((a,b)=>Math.abs(Math.log(a.w/a.h/1.5))-Math.abs(Math.log(b.w/b.h/1.5)))[0];}return p.cover?get(...p.cover):get(p.sections[0].group,p.sections[0].ids[0]);};
 function img(a,alt,cls=''){return a?'<img class="'+cls+'" src="'+a.src+'" alt="'+esc(alt)+'" width="'+a.w+'" height="'+a.h+'" loading="lazy" decoding="async">':'';}
 let contentView=false, cat='all', lastScroll=0, current=null, lbItems=[],lbIndex=0,listHash=location.hash.startsWith('#project/')?'#archive':'#works',returnHash='#works';
 const featuredIds=['bodymap','cancer','solo','nuts'];
@@ -3376,7 +3393,7 @@ function kidsBrandHTML(p){
   const n=lbItems.length;lbItems.push({a,caption:label,source,sourceLabel:'前往品牌網站'});
   return '<figure class="figure '+cls+'"><button type="button" data-image="'+n+'" aria-label="放大 '+esc(label)+'">'+img(a,label)+'</button><figcaption>'+esc(label)+'</figcaption></figure>';
  }
- return '<section class="gallery-section kids-brand-section"><div class="gallery-heading"><h2>品牌識別與網站應用</h2></div><div class="kids-brand-grid"><div class="kids-identity-panel"><h3>網站 Logo</h3><div class="kids-logo-art">'+item(logo.group,logo.ids[0],'獨立圖形識別','kids-symbol')+item(logo.group,logo.ids[1],'圖形與標準字組合','kids-lockup')+'</div><p class="kids-frame-caption">Heho 親子站｜原始品牌識別</p><div class="kids-identity-note"><h3>設計概念</h3><p>以環抱的圓形構成親子相依的意象，搭配圓潤的圖形及字樣，建立親切的網站品牌識別。</p></div></div><div class="kids-site-panel"><h3>網站實際應用</h3>'+item(live.group,live.ids[0],'Heho 親子站｜現行品牌配色','kids-site-capture',url)+'<div class="kids-site-note"><h3>應用說明</h3><p>現行網站已由後續團隊調整配色，此處僅展示原始識別的實際應用。</p><a class="website-caption" href="'+esc(url)+'" target="_blank" rel="noopener noreferrer">前往品牌網站 ↗</a></div></div></div></section><section class="gallery-section kids-calendar-section"><div class="gallery-heading"><h2>親子桌曆應用</h2><a class="website-caption" href="#project/calendar">查看完整桌曆設計 ↗</a></div><div class="kids-calendar-grid">'+item(cal.group,cal.ids[0],'桌曆封面')+item(cal.group,cal.ids[1],'月份衛教插畫')+item(cal.group,'03','月曆記事與年度日曆')+'</div></section>';
+ return '<section class="gallery-section kids-brand-section"><div class="gallery-heading"><h2>品牌識別與網站呈現</h2></div><div class="kids-brand-grid"><div class="kids-identity-panel"><h3>網站 Logo</h3><div class="kids-logo-art">'+item(logo.group,logo.ids[0],'獨立圖形識別','kids-symbol')+item(logo.group,logo.ids[1],'圖形與標準字組合','kids-lockup')+'</div><p class="kids-frame-caption">Heho 親子站｜原始品牌識別</p><div class="kids-identity-note"><h3>設計概念</h3><p>以環抱的圓形構成親子相依的意象，搭配圓潤的圖形及字樣，建立親切的網站品牌識別。</p></div></div><div class="kids-site-panel"><h3>網站上線畫面</h3>'+item(live.group,live.ids[0],'Heho 親子站｜現行品牌配色','kids-site-capture',url)+'<div class="kids-site-note"><h3>設計範圍</h3><p>現行網站已由後續團隊調整配色，此處展示原始識別及現行品牌配色。</p><a class="website-caption" href="'+esc(url)+'" target="_blank" rel="noopener noreferrer">前往品牌網站 ↗</a></div></div></div></section><section class="gallery-section kids-calendar-section"><div class="gallery-heading"><h2>親子桌曆設計</h2><a class="website-caption" href="#project/calendar">查看完整桌曆設計 ↗</a></div><div class="kids-calendar-grid">'+item(cal.group,cal.ids[0],'桌曆封面')+item(cal.group,cal.ids[1],'月份衛教插畫')+item(cal.group,'03','月曆記事與年度日曆')+'</div></section>';
 }
 function baseballBrandHTML(p){
  const logo=p.sections.find(s=>s.group==='baseball'),cards=p.sections.find(s=>s.title==='名片應用'),live=p.sections.find(s=>s.group==='live');
@@ -3386,7 +3403,7 @@ function baseballBrandHTML(p){
   const n=lbItems.length;lbItems.push({a,caption:label,source,sourceLabel:'前往品牌網站'});
   return '<figure class="figure '+cls+'"><button type="button" data-image="'+n+'" aria-label="放大 '+esc(label)+'">'+img(a,label)+'</button><figcaption>'+esc(label)+'</figcaption></figure>';
  }
- return '<section class="gallery-section baseball-brand-section"><div class="gallery-heading"><h2>品牌識別與網站應用</h2></div><div class="baseball-brand-grid"><div class="baseball-brand-panel"><h3>網站 Logo</h3>'+item(logo.group,logo.ids[0],'品牌圖形與標準字','baseball-symbol')+'<div class="baseball-panel-note"><h3>設計概念</h3><p>將棒球縫線、球棒與動態英文字樣結合，搭配深藍、金黃與紅色點綴，呈現運動媒體的活力與品牌辨識。</p></div></div><div class="baseball-brand-panel"><h3>網站實際應用</h3>'+item(live.group,live.ids[0],'夠棒網｜實際上線畫面','baseball-site-capture',url)+'<div class="baseball-panel-note"><h3>應用說明</h3><p>網站畫面僅呈現 Logo 的實際應用，網頁版面非本人設計。</p><a class="website-caption" href="'+esc(url)+'" target="_blank" rel="noopener noreferrer">前往品牌網站 ↗</a></div></div></div></section><section class="gallery-section baseball-card-section"><div class="gallery-heading"><h2>名片應用</h2></div><div class="gallery grid baseball-card-grid">'+'<figure class="figure baseball-card-mockup"><div class="baseball-desk">'+img(get(cards.group,cards.ids[0]),'名片正面','desk-front')+img(get(cards.group,cards.ids[1]),'名片背面','desk-back')+'</div><figcaption>名片應用示意</figcaption></figure><div class="baseball-card-stack">'+item(cards.group,cards.ids[0],'名片正面')+item(cards.group,cards.ids[1],'名片背面')+'</div>'+'</div></section>';
+ return '<section class="gallery-section baseball-brand-section"><div class="gallery-heading"><h2>品牌識別與網站呈現</h2></div><div class="baseball-brand-grid"><div class="baseball-brand-panel"><h3>網站 Logo</h3>'+item(logo.group,logo.ids[0],'品牌圖形與標準字','baseball-symbol')+'<div class="baseball-panel-note"><h3>設計概念</h3><p>將棒球縫線、球棒與動態英文字樣結合，搭配深藍、金黃與紅色點綴，呈現運動媒體的活力與品牌辨識。</p></div></div><div class="baseball-brand-panel"><h3>網站上線畫面</h3>'+item(live.group,live.ids[0],'夠棒網｜實際上線畫面','baseball-site-capture',url)+'<div class="baseball-panel-note"><h3>設計範圍</h3><p>網站截圖僅展示 Logo，網頁版面非本人設計。</p><a class="website-caption" href="'+esc(url)+'" target="_blank" rel="noopener noreferrer">前往品牌網站 ↗</a></div></div></div></section><section class="gallery-section baseball-card-section"><div class="gallery-heading"><h2>名片應用</h2></div><div class="gallery grid baseball-card-grid">'+'<figure class="figure baseball-card-mockup"><div class="baseball-desk">'+img(get(cards.group,cards.ids[0]),'名片正面','desk-front')+img(get(cards.group,cards.ids[1]),'名片背面','desk-back')+'</div></figure><div class="baseball-card-stack">'+item(cards.group,cards.ids[0],'名片正面')+item(cards.group,cards.ids[1],'名片背面')+'</div>'+'</div></section>';
 }
 function journalBrandHTML(p){
  const logo=p.sections.find(s=>s.group==='journal'),covers=p.sections.find(s=>s.group==='books'),url=p.links[0][1];
@@ -3397,7 +3414,7 @@ function journalBrandHTML(p){
  }
  const colors=[['深綠','#4C6C32'],['葉綠','#71B92F'],['暖黃','#F5CF31']];
  const swatches=colors.map(([label,hex])=>'<div class="journal-swatch"><span style="background:'+hex+'" aria-hidden="true"></span><strong>'+label+'</strong><small>'+hex+'</small></div>').join('');
- return '<section class="gallery-section journal-brand-section"><div class="gallery-heading"><h2>品牌識別與實際應用</h2></div><div class="journal-brand-grid"><div class="journal-identity"><h3>專刊 Logo</h3>'+item(logo.group,logo.ids[0],'健康專刊識別','journal-logo')+'<div class="journal-concept"><h3>設計概念</h3><p>書本翻頁象徵知識與閱讀，葉片呼應健康與成長。以簡潔的圖形結合 Heho 字樣，讓不同主題的專刊保有一致的品牌辨識。</p></div><div class="journal-palette"><h3>識別配色</h3><div class="journal-swatches">'+swatches+'</div><p>配色取自原始 Logo 圖檔。</p></div></div><div class="journal-applications"><h3>刊物封面應用</h3><div class="journal-books">'+covers.ids.map((id,i)=>item(covers.group,id,covers.labels[i],'journal-book',url)).join('')+'</div><div class="journal-application-note"><p>來源：希望商城實際出版品商品圖。此處僅展示本人設計的專刊 Logo 在各刊物封面的應用，並非所有封面皆由本人設計。</p><a class="website-caption" href="'+esc(url)+'" target="_blank" rel="noopener noreferrer">查看出版品 ↗</a></div></div></div></section>';
+ return '<section class="gallery-section journal-brand-section"><div class="gallery-heading"><h2>品牌識別與系列刊物</h2></div><div class="journal-brand-grid"><div class="journal-identity"><h3>專刊 Logo</h3>'+item(logo.group,logo.ids[0],'健康專刊識別','journal-logo')+'<div class="journal-concept"><h3>設計概念</h3><p>書本翻頁象徵知識與閱讀，葉片呼應健康與成長。以簡潔的圖形結合 Heho 字樣，讓不同主題的專刊保有一致的品牌辨識。</p></div><div class="journal-palette"><h3>識別配色</h3><div class="journal-swatches">'+swatches+'</div><p>配色取自原始 Logo 圖檔。</p></div></div><div class="journal-applications"><h3>系列刊物封面</h3><div class="journal-books">'+covers.ids.map((id,i)=>item(covers.group,id,covers.labels[i],'journal-book',url)).join('')+'</div><div class="journal-application-note"><p>來源：希望商城實際出版品商品圖。此處僅展示本人設計的專刊 Logo 在各刊物封面的應用，並非所有封面皆由本人設計。</p><a class="website-caption" href="'+esc(url)+'" target="_blank" rel="noopener noreferrer">查看出版品 ↗</a></div></div></div></section>';
 }
 function projectSections(p){
  if(p.id==='kids')return kidsBrandHTML(p);
@@ -3480,15 +3497,17 @@ function composeCase(view,id){
 }
 
 function platformPreview88(p){
- const id=p.id;if(!['herbal','drink','children','mother','member','salmon','lutein'].includes(id))return '';
- const image=n=>img(get(id,n),p.title+'｜應用素材');
+ const id=p.id;if(!['herbal','drink','children','mother','member','salmon','lutein','summer','chubb'].includes(id))return '';
+ const solo=['summer','chubb'].includes(id), product=['salmon','lutein'].includes(id);
+ const image=n=>img(get(id,n),p.title+'｜展示素材').replace('loading="lazy"','loading="eager"');
  const phone=(n,label,brand='社群')=>'<figure><div class="platform88-phone"><div class="platform88-bar"><span class="platform88-brand">'+brand+'</span><span aria-hidden="true">☰</span></div><div class="platform88-content">'+image(n)+'</div></div><figcaption>'+label+'</figcaption></figure>';
- const article=id==='drink', product=['salmon','lutein'].includes(id);
- const nav=article?'健康資訊　｜　生活保健　｜　專題文章':'商品分類　｜　最新活動　｜　品牌專區';
- const header='<div class="monitor89-header"><strong>'+ (article?'健康資訊':'MY HOPE 希望商城')+'</strong><span class="monitor89-search">搜尋'+(article?'文章':'商品')+'</span><span>'+(article?'文章分類':'會員　購物車')+'</span></div><div class="monitor89-nav">'+nav+'</div>';
- const content=article?'<div class="monitor89-article"><div class="monitor89-lines"><i></i><i></i><i></i></div>'+image('03')+'<div class="monitor89-lines"><i></i><i></i></div></div>':image('01')+'<div class="monitor89-sub">'+'推薦商品'+'</div>'+'<div class="monitor89-products">'+[1,2,3,4].map(()=>'<span><i></i><b></b></span>').join('')+'</div>';
- const desktop='<figure><div class="monitor89"><div class="monitor89-screen"><div class="monitor89-browser"><span>● ● ●</span><span>'+(article?'健康資訊網頁':'myhope.com.tw')+'</span></div>'+header+'<div class="monitor89-page">'+content+'</div></div></div><div class="monitor89-stand" aria-hidden="true"></div><figcaption>'+(article?'電腦版文章廣告':'電腦版商城首頁')+'</figcaption></figure>';
- return '<section class="platform88"><div class="gallery-heading"><h2>平台應用示意</h2></div><div class="platform88-stage monitor89-stage">'+desktop+phone(article?'02':product?'04':'02',article||product?'限時動態':'手機版官網',article||product?'社群':'MY HOPE')+'</div><p class="platform88-note">以原始設計素材模擬平台版位，非實際上線截圖。完整作品見下方。</p></section>';
+ const nav=solo?'健康資訊　｜　生活保健　｜　醫學專區':'商品分類　｜　最新活動　｜　品牌專區';
+ const header='<div class="monitor89-header"><strong>'+(solo?'Heho 健康':'MY HOPE 希望商城')+'</strong><span class="monitor89-search">搜尋'+(solo?'文章':'商品')+'</span><span>'+(solo?'文章分類':'會員　購物車')+'</span></div><div class="monitor89-nav">'+nav+'</div>';
+ const cards='<div class="monitor89-sub">'+(solo?'專題文章':'推薦商品')+'</div><div class="monitor89-products">'+[1,2,3,4].map(()=>'<span><i></i><b></b></span>').join('')+'</div>';
+ const banner=id==='drink'?'03':'01';
+ const content=id==='chubb'?'<div class="monitor94-ad"><div class="monitor89-lines"><i></i><i></i></div>'+image(banner)+'<div class="monitor89-lines"><i></i><i></i><i></i></div></div>':image(banner)+cards;
+ const desktop='<figure><div class="monitor89"><div class="monitor89-screen"><div class="monitor89-browser"><span>● ● ●</span><span>'+(solo?'heho.com.tw':'myhope.com.tw')+'</span></div>'+header+'<div class="monitor89-page">'+content+'</div></div></div><div class="monitor89-stand" aria-hidden="true"></div><figcaption>'+(id==='chubb'?'網頁廣告版位示意':id==='summer'?'網站專題頁示意':'商城首頁示意')+'</figcaption></figure>';
+ return '<section class="platform88"><div class="gallery-heading"><h2>'+ (solo?'網頁展示':'平台展示')+'</h2></div><div class="platform88-stage monitor89-stage'+(solo?' monitor94-only':'')+'">'+desktop+(solo?'':phone(id==='drink'?'02':product?'04':'02',id==='drink'||product?'限時動態':'手機版官網',id==='drink'||product?'社群':'MY HOPE'))+'</div><p class="platform88-note">以原始素材模擬網頁版位，非實際上線截圖。</p></section>';
 }
 
 function detail(p){
@@ -3503,6 +3522,7 @@ function detail(p){
   info.before(shell);shell.append(info,content);
  }
  composeCase($('#detail-view'),p.id);
+ if(p.id==='baseball')$('#detail-view').querySelectorAll('.baseball-card-section figcaption').forEach(el=>el.remove());
  if(p.id==='hello')for(const headingEl of document.querySelectorAll('#detail-view h2,#detail-view h3')){
  if(headingEl.textContent.trim()==='Facebook 單圖與 Instagram 三格')headingEl.innerHTML='Facebook 單圖與 <span class="ig-title77">Instagram 三格</span>';
  }
@@ -3517,7 +3537,7 @@ function guideArticleHTML(c){
 function guideDetail(c){
  lbItems=[];bookState=null;spreadState=null;current=projects.find(p=>p.id==='solo');
  $('#home-view').hidden=true;$('#archive-view').hidden=true;$('#detail-view').hidden=false;
- $('#detail-view').innerHTML='<a class="back" href="#project/solo">返回自主圖文企劃</a><div class="detail-header guide-detail-header"><div><p class="kicker">自主圖文企劃 · Heho</p><h1>'+esc(c.title)+'</h1></div><aside class="detail-role"><h2>專案角色</h2><p>'+(c.id==='hemorrhoid'?'我規劃文章架構，繪製生活情境插畫，並用比較圖整理不同類型與分級。':'我依嬰兒、成人與自救三種情境，分成三張圖示範人物姿勢與動作。')+'</p></aside></div>'+c.sections.map(sectionHTML).join('')+guideArticleHTML(c)+'<nav class="project-nav" aria-label="返回企劃"><a href="#project/solo">返回自主圖文企劃</a></nav>';
+ $('#detail-view').innerHTML='<a class="back" href="#project/solo">返回自主圖文企劃</a><div class="detail-header guide-detail-header"><div><p class="kicker">自主圖文企劃 · Heho</p><h1>'+esc(c.title)+'</h1></div><aside class="detail-role"><h2>專案角色</h2><p>'+(c.id==='hemorrhoid'?'規劃文章架構、繪製生活情境插畫，並以比較圖整理不同類型與分級。':'依嬰兒、成人與自救三種情境規劃分步圖解，繪製人物姿勢及動作示意。')+'</p></aside></div>'+c.sections.map(sectionHTML).join('')+guideArticleHTML(c)+'<nav class="project-nav" aria-label="返回企劃"><a href="#project/solo">返回自主圖文企劃</a></nav>';
  composeCase($('#detail-view'),c.id);
  document.title=c.title+'｜Emily Ho';window.scrollTo({top:0,behavior:'instant'});
 }
