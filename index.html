@@ -2755,6 +2755,23 @@ html{overflow-x:hidden} @supports(overflow:clip){html{overflow-x:clip}}
 .summer118-mobile{display:none}
 @media(max-width:650px){#detail-view[data-project="summer"] .summer118-desktop{display:none!important}#detail-view[data-project="summer"] .summer118-mobile{display:block!important}#detail-view[data-project="summer"] .monitor89-screen{aspect-ratio:auto;min-height:0}#detail-view[data-project="summer"] .monitor89-page{flex:none;overflow:visible}#detail-view[data-project="summer"] .summer118-mobile img{display:block;width:100%;height:auto;object-fit:contain}}
 </style>
+<script id="portfolio-analytics">
+(function(){
+ const id='G-1RRWGFNPWP', key='portfolio-owner-optout';
+ const q=new URLSearchParams(location.search);
+ let excluded=false;
+ try { if(q.get('analytics')==='off')localStorage.setItem(key,'1'); if(q.get('analytics')==='on')localStorage.removeItem(key); excluded=localStorage.getItem(key)==='1'; } catch(e){}
+ if(q.get('analytics')==='off'||excluded){window['ga-disable-'+id]=true;return;}
+ window.dataLayer=window.dataLayer||[];
+ window.gtag=function(){dataLayer.push(arguments);};
+ gtag('js',new Date());
+ gtag('config',id,{send_page_view:false,allow_google_signals:false,allow_ad_personalization_signals:false});
+ const script=document.createElement('script');script.async=true;script.src='https://www.googletagmanager.com/gtag/js?id='+id;document.head.appendChild(script);
+ let previous='';
+ function track(){const hash=location.hash.slice(1);const route=/^(project\/|category\/|content\/|guide\/)/.test(hash)||hash==='archive'?hash:'home';if(route===previous)return;const url=location.origin+location.pathname+'#'+route;gtag('event','page_view',{page_location:url,page_title:document.title,page_referrer:previous?location.origin+location.pathname+'#'+previous:document.referrer});previous=route;}
+ window.addEventListener('portfolio-route',track);
+})();
+</script>
 </head>
 <body>
 <header class="header"><div class="nav-wrap"><a class="wordmark" href="#home" aria-label="返回首頁">Emily Ho<span>.</span><small>何宜庭</small></a><nav aria-label="主選單"><a href="#works">精選作品</a><a href="#archive">作品分類</a><a href="#about">關於我</a><a href="#contact">聯絡</a></nav></div></header>
@@ -3778,7 +3795,8 @@ $('#copy-email').addEventListener('click',async()=>{
  }
  button.textContent='已複製';setTimeout(()=>button.textContent='複製電子郵件',1300);
 });
-window.addEventListener('hashchange',route);route();
+function trackedRoute(){route();window.dispatchEvent(new Event('portfolio-route'));}
+window.addEventListener('hashchange',trackedRoute);trackedRoute();
 })().catch(e=>{console.error(e);document.querySelector('#empty').hidden=false;document.querySelector('#empty').textContent='作品載入失敗，請重新整理頁面。'});
 </script>
 <script id="editorial-identity-motion">
