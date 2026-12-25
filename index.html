@@ -2724,7 +2724,17 @@ html{overflow-x:hidden} @supports(overflow:clip){html{overflow-x:clip}}
 #detail-view[data-project="expert-talk"] .ex101-status{margin:8px 0 14px}
 #detail-view[data-project="expert-talk"] .ex100-card figcaption{font-size:14px}
 @media(max-width:650px){#detail-view[data-project="expert-talk"] .ex103-evolution,#detail-view[data-project="expert-talk"] .ex100-system .ex101-spec{grid-template-columns:1fr;gap:24px}#detail-view[data-project="expert-talk"] .ex103-evolution{gap:48px}#detail-view[data-project="expert-talk"] .ex101-spec>div.ex108-example{width:100%}}
-</style></head>
+</style><style id="portfolio-v112">
+#detail-view[data-project="expert-talk"] .gallery-section:has(.ex101-status){border-top:0;padding-top:0;margin-top:40px}
+@media(min-width:651px){
+#detail-view[data-project="expert-talk"] .ex103-evolution{grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:start}
+#detail-view[data-project="expert-talk"] .ex103-evolution .ex100-card button{aspect-ratio:16/9;align-items:center;justify-content:center}
+#detail-view[data-project="expert-talk"] .ex103-evolution .ex100-card:first-child button img{width:90%;height:auto}
+#detail-view[data-project="expert-talk"] .ex103-evolution .ex100-card:nth-child(2) button img{width:100%;height:auto}
+#detail-view[data-project="expert-talk"] .ex103-evolution:after{left:50%;margin-top:calc((100% - 64px)*.140625 - 17px)}
+}
+</style>
+</head>
 <body>
 <header class="header"><div class="nav-wrap"><a class="wordmark" href="#home" aria-label="返回首頁">Emily Ho<span>.</span><small>何宜庭</small></a><nav aria-label="主選單"><a href="#works">精選作品</a><a href="#archive">作品分類</a><a href="#about">關於我</a><a href="#contact">聯絡</a></nav></div></header>
 <main id="home-view">
