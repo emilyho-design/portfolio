@@ -2751,6 +2751,10 @@ html{overflow-x:hidden} @supports(overflow:clip){html{overflow-x:clip}}
 #detail-view[data-project="expert-talk"] .ex103-evolution .ex100-card:nth-child(2) button{margin-bottom:14px}
 }
 </style>
+<style id="portfolio-v118">
+.summer118-mobile{display:none}
+@media(max-width:650px){#detail-view[data-project="summer"] .summer118-desktop{display:none!important}#detail-view[data-project="summer"] .summer118-mobile{display:block!important}#detail-view[data-project="summer"] .monitor89-screen{aspect-ratio:auto;min-height:0}#detail-view[data-project="summer"] .monitor89-page{flex:none;overflow:visible}#detail-view[data-project="summer"] .summer118-mobile img{display:block;width:100%;height:auto;object-fit:contain}}
+</style>
 </head>
 <body>
 <header class="header"><div class="nav-wrap"><a class="wordmark" href="#home" aria-label="返回首頁">Emily Ho<span>.</span><small>何宜庭</small></a><nav aria-label="主選單"><a href="#works">精選作品</a><a href="#archive">作品分類</a><a href="#about">關於我</a><a href="#contact">聯絡</a></nav></div></header>
@@ -3662,8 +3666,8 @@ function platformPreview88(p){
  const header='<div class="monitor89-header"><strong>'+(solo?'Heho 健康':'MY HOPE 希望商城')+'</strong><span class="monitor89-search">搜尋'+(solo?'文章':'商品')+'</span><span>'+(solo?'文章分類':'會員　購物車')+'</span></div><div class="monitor89-nav">'+nav+'</div>';
  const cards='<div class="monitor89-sub">'+(solo?'專題文章':'推薦商品')+'</div><div class="monitor89-products">'+[1,2,3,4].map(()=>'<span><i></i><b></b></span>').join('')+'</div>';
  const banner=id==='drink'?'03':'01';
- const content=id==='chubb'?'<div class="monitor94-ad"><div class="monitor89-lines"><i></i><i></i></div>'+image(banner)+'<div class="monitor89-lines"><i></i><i></i><i></i></div></div>':image(banner)+cards;
- const desktop='<figure><div class="monitor89"><div class="monitor89-screen"><div class="monitor89-browser"><span>● ● ●</span><span>'+(solo?'heho.com.tw':'myhope.com.tw')+'</span></div>'+header+'<div class="monitor89-page">'+content+'</div></div></div><div class="monitor89-stand" aria-hidden="true"></div><figcaption>'+(id==='chubb'?'網頁廣告版位示意':id==='summer'?'網站專題頁示意':'商城首頁示意')+'</figcaption></figure>';
+ const content=id==='chubb'?'<div class="monitor94-ad"><div class="monitor89-lines"><i></i><i></i></div>'+image(banner)+'<div class="monitor89-lines"><i></i><i></i><i></i></div></div>':id==='summer'?'<div class="summer118-desktop">'+image(banner)+cards+'</div><div class="summer118-mobile">'+image(banner)+'</div>':image(banner)+cards;
+ const desktop='<figure><div class="monitor89"><div class="monitor89-screen"><div class="monitor89-browser"><span>● ● ●</span><span>'+(solo?'heho.com.tw':'myhope.com.tw')+'</span></div>'+header+'<div class="monitor89-page">'+content+'</div></div></div><div class="monitor89-stand" aria-hidden="true"></div>'+(id==='summer'?'':'<figcaption>'+(id==='chubb'?'網頁廣告版位示意':'商城首頁示意')+'</figcaption>')+'</figure>';
  return '<section class="platform88"><div class="gallery-heading"><h2>'+ (solo?'網頁展示':'平台展示')+'</h2></div><div class="platform88-stage monitor89-stage'+(solo?' monitor94-only':'')+'">'+desktop+(solo?'':phone(id==='drink'?'02':product?'04':'02',id==='drink'||product?'限時動態':'手機版官網',id==='drink'||product?'社群':'MY HOPE'))+'</div><p class="platform88-note">以原始素材模擬網頁版位，非實際上線截圖。</p></section>';
 }
 
