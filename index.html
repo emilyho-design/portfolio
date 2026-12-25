@@ -2630,7 +2630,7 @@ html{overflow-x:hidden} @supports(overflow:clip){html{overflow-x:clip}}
 #detail-view[data-project="training"] .training-grid97>.figure button{display:block;width:100%;max-width:100%;height:auto;aspect-ratio:auto}
 #detail-view[data-project="training"] .training-grid97>.figure img{display:block;width:100%;height:auto;max-height:none;object-fit:contain}
 @media(max-width:600px){#detail-view[data-project="training"] .training-ads97>.gallery.training-grid97{gap:14px 10px}}
-</style></head>
+</style><style>.expert-browser99{max-width:760px;margin:0 auto;border:1px solid #dedbd5;border-radius:12px;overflow:hidden;background:#fff;color:#333}.expert-bar99{display:flex;align-items:center;gap:16px;background:#f2f1ee;padding:10px 16px;font-size:12px;color:#777}.expert-bar99 span+span{flex:1;text-align:center;background:white;border-radius:5px;padding:4px}.expert-page99{padding:clamp(14px,4vw,36px)}.expert-brand99{color:#64883c;font-size:24px}.expert-rule99{height:1px;background:#e5e5e5;margin:12px 0}.expert-page99 h3{margin:14px 0;font-size:20px}.expert-player99{position:relative}.expert-player99 img{display:block;width:100%;height:auto}.expert-play99{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);background:#e62117;color:white;border-radius:12px;padding:8px 20px;font-size:24px;line-height:1.2}.expert-page99 p{font-size:12px;color:#777;margin:12px 0}</style></head>
 <body>
 <header class="header"><div class="nav-wrap"><a class="wordmark" href="#home" aria-label="返回首頁">Emily Ho<span>.</span><small>何宜庭</small></a><nav aria-label="主選單"><a href="#works">精選作品</a><a href="#archive">作品分類</a><a href="#about">關於我</a><a href="#contact">聯絡</a></nav></div></header>
 <main id="home-view">
@@ -3032,6 +3032,7 @@ assets.cancer.accu={src:'assets/images/995c02624e494bce.webp',w:1080,h:540};
 assets.cancer.small={src:'assets/images/47c8caa99c42f2e2.png',w:300,h:90};
 assets.cancer.wide54={src:'assets/images/247b01a314228cc1.webp',w:1920,h:1080};
 assets.nuts.home34={src:"assets/images/e76addcdd622ed39.webp",w:1254,h:759};
+assets.expertTalk={"1": {"src": "assets/images/expert-talk-v99-1.png", "w": 1980, "h": 1080}, "2": {"src": "assets/images/expert-talk-v99-2.png", "w": 1280, "h": 720}, "3": {"src": "assets/images/expert-talk-v99-3.png", "w": 1920, "h": 1080}, "4": {"src": "assets/images/expert-talk-v99-4.png", "w": 1920, "h": 1080}};
 const get=(g,i)=>assets[g]?.[i];
 
 // Curated archive order; preserve grouped projects and all existing assets.
@@ -3098,7 +3099,8 @@ toy:['遛小孩玩具屋','社群視覺與店面外牆設計'],
 Object.entries(portfolioNames).forEach(([key,[title,subtitle]])=>{
  const p=projectById(key);p.originalTitle=p.title;p.title=title;p.subtitle=subtitle;
 });
-const archiveOrder=['template','baseball','kids','journal','bodymap','cancer','summer','emergency','aging','solo','ab','matthew','parkinson','acne','nuts','herbal','salmon','lutein','drink','children','mother','member','chubb','banners','kgc','scar','training','diabetes','calendar','dm','school','poster','printads','hello','peanut','zero','video','toy'];
+projects.push(P('expert-talk','Heho 專家說','social','Heho','初期配合急診室專區設計影音封面，後續延伸為系列模板，建立人物配置、主副標層級與字數規範，並依改版需求提出兩款視覺方案。','影音封面設計、模板規劃與圖文配置規範。',[S('影音封面情境示意','expertTalk',['2'],'expert-mock99'),S('初期設計與模板建立','expertTalk',['1','2'],'grid','',['初期版型','第二版模板']),S('改版設計提案','expertTalk',['3','4'],'grid','兩款改版提案未正式上線。',['藍色系提案','黃藍配色提案'])],{cover:['expertTalk','3'],subtitle:'影音封面模板與改版提案'}));
+const archiveOrder=['template','baseball','kids','journal','bodymap','cancer','summer','emergency','aging','solo','ab','matthew','parkinson','acne','nuts','herbal','salmon','lutein','drink','children','mother','member','chubb','banners','kgc','scar','training','diabetes','calendar','dm','school','poster','printads','hello','peanut','zero','video','expert-talk','toy'];
 const archiveRank=p=>{const i=archiveOrder.indexOf(p.id);return i<0?archiveOrder.length:i;};
 projects.sort((a,b)=>archiveRank(a)-archiveRank(b));
 clientProjects.sort((a,b)=>archiveRank(a)-archiveRank(b));
@@ -3347,6 +3349,8 @@ function erEditorial(){
 function moveExpert(button,direction){const track=button.closest('.expert-slider').querySelector('.expert-track');const card=track.firstElementChild;if(!card)return;const gap=parseFloat(getComputedStyle(track).columnGap)||0;const count=button.closest('.expert-slider').classList.contains('expert-desktop')&&innerWidth>650?2:1;track.scrollBy({left:direction*(card.getBoundingClientRect().width+gap)*count,behavior:'smooth'});}
 function pairedExperts(s){const mobile=['06','07','16','08','09','14'],desktop=['10','12','03','13','11','15'],names=['李龍騰','林明憲','詹鼎正','林經甫','林靜芸','許中華'];const pic=(id,i)=>{const a=get('aging',id);return '<figure><img src="'+a.src+'" alt="'+names[i]+'" draggable="false"></figure>'};const pages=mobile.map((id,i)=>'<div class="expert-page"><div><small>手機版</small>'+pic(id,i)+'</div><div><small>電腦版</small>'+pic(desktop[i],i)+pic(desktop[(i+1)%6],(i+1)%6)+'</div></div>').join('');return '<section class="gallery-section">'+heading(s)+'<div class="expert-paired"><div class="expert-scroll" tabindex="0" aria-label="左右滑動專家小卡">'+pages+'</div><div class="expert-nav"><span>左右滑動或拖曳查看更多</span></div></div></section>'}function expertStep(b,d){const t=b.closest('.expert-paired').querySelector('.expert-scroll');t.scrollBy({left:d*(t.clientWidth+16),behavior:'smooth'})}function expertDrag(e,t){if(e.pointerType!=='mouse'||e.button!==0)return;t.dataset.x=e.clientX;t.dataset.left=t.scrollLeft;t.setPointerCapture(e.pointerId);t.classList.add('dragging')}function expertMove(e,t){if(t.classList.contains('dragging'))t.scrollLeft=Number(t.dataset.left)+Number(t.dataset.x)-e.clientX}function expertEnd(t){t.classList.remove('dragging')}
 function sectionHTML(s){
+ if(s.layout==='expert-mock99')return '<section class="gallery-section">'+heading(s)+'<div class="expert-browser99"><div class="expert-bar99"><span>● ● ●</span><span>heho.com.tw</span></div><div class="expert-page99"><strong class="expert-brand99">Heho 健康</strong><div class="expert-rule99"></div><h3>Heho 專家說</h3><div class="expert-player99">'+img(get('expertTalk','2'),'專家說第二版封面模板')+'<span class="expert-play99" aria-hidden="true">▶</span></div><p>影音封面置入文章播放器之情境示意（非實際網站截圖）</p><a class="website-caption" href="https://heho.com.tw/archives/387538" target="_blank" rel="noopener noreferrer">查看實際上線文章 ↗</a></div></div></section>';
+
  if(s.layout==='expert-paired')return pairedExperts(s);
  if(s.layout==='er-editorial')return erEditorial();
  if(s.layout.startsWith('body-'))return bodyHTML(s);
